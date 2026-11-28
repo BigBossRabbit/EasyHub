@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T07:53:48.063Z",
+  "generatedAt": "2026-11-28T20:08:32.684Z",
   "jobs": {
     "stackerNews": [
       {
@@ -107,6 +107,18 @@
   },
   "bounties": [
     {
+      "id": 2027068309,
+      "title": "Minor borders/transparency update",
+      "url": "https://github.com/getAlby/bitcoin-connect/issues/144",
+      "kind": "first issue",
+      "repo": "getAlby/bitcoin-connect",
+      "labels": [
+        "good first issue"
+      ],
+      "amount": null,
+      "createdAt": "2023-12-05T20:27:33Z"
+    },
+    {
       "id": 4094406425,
       "title": "Refactor walkthrough.md - remove mentions of apps and unify plugins terminology",
       "url": "https://github.com/btcpayserver/btcpayserver-doc/issues/1559",
@@ -168,18 +180,6 @@
       "createdAt": "2024-11-14T05:05:22Z"
     },
     {
-      "id": 2058803979,
-      "title": "Don't show \"connected to\" on connection error",
-      "url": "https://github.com/getAlby/bitcoin-connect/issues/174",
-      "kind": "first issue",
-      "repo": "getAlby/bitcoin-connect",
-      "labels": [
-        "good first issue"
-      ],
-      "amount": null,
-      "createdAt": "2023-12-28T20:38:11Z"
-    },
-    {
       "id": 5503048425,
       "title": "RFC: Evolving the Android Demo into a Functional Reference Wallet",
       "url": "https://github.com/fedimint/fedimint-sdk/issues/399",
@@ -238,15 +238,9 @@
       "description": "Comments"
     },
     {
-      "title": "Abundant Mines plans landfill-powered Bitcoin mine near Mexico City",
-      "link": "https://www.datacenterdynamics.com/en/news/abundant-mines-plans-landfill-powered-bitcoin-mine-near-mexico-city/",
-      "pubDate": "Fri, 27 Nov 2026 22:17:19 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Linky - send bitcoin like a message — Hynek | bitcoin++ Berlin, payments edition",
-      "link": "https://youtu.be/nqK2kPimYIU",
-      "pubDate": "Thu, 19 Nov 2026 23:20:09 GMT",
+      "title": "Bull Bitcoin geht auf Deutschland-Tour! 🇩🇪",
+      "link": "https://stacker.news/items/1622282",
+      "pubDate": "Sat, 28 Nov 2026 16:51:54 GMT",
       "description": "Comments"
     },
     {
@@ -256,39 +250,45 @@
       "description": "Comments"
     },
     {
-      "title": "Bitcoin Core and CLN disclosures, BIP editors - Bitcoin Optech Newsletter #433",
-      "link": "https://bitcoinops.org/en/newsletters/2026/11/27/",
-      "pubDate": "Fri, 27 Nov 2026 13:33:29 GMT",
+      "title": "A Lodging for Wayfaring Men Book Club: What is &quot;Good?&quot; by Prester John",
+      "link": "https://stacker.news/items/1622191",
+      "pubDate": "Sat, 28 Nov 2026 14:27:45 GMT",
       "description": "Comments"
     },
     {
-      "title": "AskSN: What should Blok do with his extra fiat?",
-      "link": "https://stacker.news/items/1621883",
-      "pubDate": "Fri, 27 Nov 2026 17:44:32 GMT",
+      "title": "FCC approves SpaceX plan to put AI data centers in space",
+      "link": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
+      "pubDate": "Thu, 26 Nov 2026 13:18:17 GMT",
       "description": "Comments"
     },
     {
-      "title": "hypereffect",
-      "link": "https://hypereffect.dev/",
-      "pubDate": "Fri, 27 Nov 2026 23:38:51 GMT",
+      "title": "A Lodging for Wayfaring Men Book Club: Chapter 4",
+      "link": "https://stacker.news/items/1618653",
+      "pubDate": "Sat, 21 Nov 2026 14:38:47 GMT",
       "description": "Comments"
     },
     {
-      "title": "OCC shut down Indiana based United Fidelity Bank",
-      "link": "https://edition.cnn.com/2026/11/27/business/united-fidelity-bank-fdic",
-      "pubDate": "Sat, 28 Nov 2026 07:04:12 GMT",
+      "title": "Messy Work Makes Your Job AI Proof (The New York Times, Luis Garicano)",
+      "link": "https://www.nytimes.com/2026/11/27/opinion/ai-jobs.html",
+      "pubDate": "Sat, 28 Nov 2026 17:22:14 GMT",
       "description": "Comments"
     },
     {
-      "title": "A woman in Edwardian era fashion, 1905",
-      "link": "https://stacker.news/items/1622001",
-      "pubDate": "Fri, 27 Nov 2026 23:59:34 GMT",
+      "title": "SN Saturday Newsletter 11/28/26",
+      "link": "https://stacker.news/items/1622274",
+      "pubDate": "Sat, 28 Nov 2026 16:30:40 GMT",
       "description": "Comments"
     },
     {
-      "title": "They climbed to 6,277 meters to play chess and seek a world record",
-      "link": "https://www.infobae.com/historias/2026/11/26/subieron-a-6277-metros-de-altura-en-ecuador-para-jugar-una-partida-de-ajedrez-y-buscar-un-record-mundial-y-quieren-defender-el-titulo/",
-      "pubDate": "Fri, 27 Nov 2026 21:47:49 GMT",
+      "title": "Global Bitcoin Adoption Index — 2026 Edition",
+      "link": "https://www.cornellbtcindex.xyz",
+      "pubDate": "Thu, 26 Nov 2026 13:45:56 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Taprim: Build and analyze custom Taproot spending conditions",
+      "link": "https://stacker.news/items/1622084",
+      "pubDate": "Sat, 28 Nov 2026 07:45:18 GMT",
       "description": "Comments"
     }
   ]
