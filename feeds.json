@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T20:08:32.684Z",
+  "generatedAt": "2026-11-29T07:31:39.618Z",
   "jobs": {
     "stackerNews": [
       {
@@ -232,6 +232,12 @@
   ],
   "news": [
     {
+      "title": "Seeking Advice- Selling Bitcoin without it being seized for &quot;compliance reasons&quot;",
+      "link": "https://stacker.news/items/1622457",
+      "pubDate": "Sun, 29 Nov 2026 06:09:52 GMT",
+      "description": "Comments"
+    },
+    {
       "title": "Two weeks in Czechia without a bank account: paying with Bitcoin",
       "link": "https://stacker.news/items/1622056",
       "pubDate": "Sat, 28 Nov 2026 04:49:41 GMT",
@@ -244,9 +250,21 @@
       "description": "Comments"
     },
     {
-      "title": "OpenBitcoin.com: A new bitcoin block explorer with guides tools and games",
-      "link": "https://stacker.news/items/1551074",
-      "pubDate": "Wed, 19 Aug 2026 19:44:47 GMT",
+      "title": "Are our wildest dreams really just a prompt away?",
+      "link": "https://stacker.news/items/1622383",
+      "pubDate": "Sat, 28 Nov 2026 21:59:28 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "October Architecture Billings Index Ticks Up to 44.9, Still Shrinking",
+      "link": "https://www.archpaper.com/2026/11/october-architecture-billings-index-2026",
+      "pubDate": "Sun, 29 Nov 2026 01:29:47 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "An Invisible Move Shoves Den to 1500 Rapid",
+      "link": "https://stacker.news/items/1622321",
+      "pubDate": "Sat, 28 Nov 2026 19:13:31 GMT",
       "description": "Comments"
     },
     {
@@ -256,39 +274,21 @@
       "description": "Comments"
     },
     {
-      "title": "FCC approves SpaceX plan to put AI data centers in space",
-      "link": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-      "pubDate": "Thu, 26 Nov 2026 13:18:17 GMT",
+      "title": "Community Garden",
+      "link": "https://stacker.news/items/1622020",
+      "pubDate": "Sat, 28 Nov 2026 00:55:32 GMT",
       "description": "Comments"
     },
     {
-      "title": "A Lodging for Wayfaring Men Book Club: Chapter 4",
-      "link": "https://stacker.news/items/1618653",
-      "pubDate": "Sat, 21 Nov 2026 14:38:47 GMT",
+      "title": "Luka is kinda a bitch",
+      "link": "https://x.com/mike_daddino/status/2126686864161862069",
+      "pubDate": "Sat, 28 Nov 2026 19:11:11 GMT",
       "description": "Comments"
     },
     {
-      "title": "Messy Work Makes Your Job AI Proof (The New York Times, Luis Garicano)",
-      "link": "https://www.nytimes.com/2026/11/27/opinion/ai-jobs.html",
-      "pubDate": "Sat, 28 Nov 2026 17:22:14 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "SN Saturday Newsletter 11/28/26",
-      "link": "https://stacker.news/items/1622274",
-      "pubDate": "Sat, 28 Nov 2026 16:30:40 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Global Bitcoin Adoption Index — 2026 Edition",
-      "link": "https://www.cornellbtcindex.xyz",
-      "pubDate": "Thu, 26 Nov 2026 13:45:56 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Taprim: Build and analyze custom Taproot spending conditions",
-      "link": "https://stacker.news/items/1622084",
-      "pubDate": "Sat, 28 Nov 2026 07:45:18 GMT",
+      "title": "A family on their porch in Alabama, 1956",
+      "link": "https://stacker.news/items/1622412",
+      "pubDate": "Sun, 29 Nov 2026 00:05:32 GMT",
       "description": "Comments"
     }
   ]
