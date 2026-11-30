@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:35:09.510Z",
+  "generatedAt": "2026-11-30T08:28:45.312Z",
   "jobs": {
     "stackerNews": [
       {
@@ -232,6 +232,30 @@
   ],
   "news": [
     {
+      "title": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy",
+      "link": "https://abcnews.com/Business/wireStory/tiny-caribbean-island-turns-bitcoin-tycoon-save-economy-138516882",
+      "pubDate": "Sun, 29 Nov 2026 21:30:30 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "OpenBitcoin.com: A new bitcoin block explorer with guides tools and games",
+      "link": "https://stacker.news/items/1551074",
+      "pubDate": "Wed, 19 Aug 2026 19:44:47 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Liquid sees almost 2000 BTC in pegouts",
+      "link": "https://x.com/mononautical/status/2127201628784853101",
+      "pubDate": "Mon, 30 Nov 2026 05:27:03 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Nirvati - The secure way to run your node",
+      "link": "https://stacker.news/items/1622773",
+      "pubDate": "Sun, 29 Nov 2026 22:48:44 GMT",
+      "description": "Comments"
+    },
+    {
       "title": "Every call - Scott Aaronson",
       "link": "https://scottaaronson.blog/?p=10387",
       "pubDate": "Sun, 29 Nov 2026 18:07:37 GMT",
@@ -244,9 +268,9 @@
       "description": "Comments"
     },
     {
-      "title": "The Russian billionaire with a secret stake in Tether - FT",
-      "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13",
-      "pubDate": "Sun, 29 Nov 2026 14:52:01 GMT",
+      "title": "Taprim: Build and analyze custom Taproot spending conditions",
+      "link": "https://stacker.news/items/1622084",
+      "pubDate": "Sat, 28 Nov 2026 07:45:18 GMT",
       "description": "Comments"
     },
     {
@@ -256,39 +280,15 @@
       "description": "Comments"
     },
     {
-      "title": "Taprim: Build and analyze custom Taproot spending conditions",
-      "link": "https://stacker.news/items/1622084",
-      "pubDate": "Sat, 28 Nov 2026 07:45:18 GMT",
+      "title": "The Bitcoin Faucet is Back - jack",
+      "link": "https://btc.day/",
+      "pubDate": "Fri, 03 Apr 2026 16:31:30 GMT",
       "description": "Comments"
     },
     {
-      "title": "Seeking Advice- Selling Bitcoin without it being seized for &quot;compliance reasons&quot;",
-      "link": "https://stacker.news/items/1622457",
-      "pubDate": "Sun, 29 Nov 2026 06:09:52 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "NFL Sunday- Discussion Thread",
-      "link": "https://stacker.news/items/1622643",
-      "pubDate": "Sun, 29 Nov 2026 18:00:21 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Update on Paolo IV",
-      "link": "https://stacker.news/items/1622610",
-      "pubDate": "Sun, 29 Nov 2026 16:25:26 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Announcement of the announcement of the breaking of all cryptography",
-      "link": "https://cirg.org/statements/1/",
-      "pubDate": "Sun, 29 Nov 2026 14:36:12 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Stacker Sports Pod • Episode 111: Giving Thanks for Football and NBA Cup QFs",
-      "link": "https://fountain.fm/episode/dnhemnPbQ57I8AeH4Qmz",
-      "pubDate": "Sun, 29 Nov 2026 13:39:22 GMT",
+      "title": "On the Holy Spirit, the Artist and the Sage",
+      "link": "https://stacker.news/items/1622813",
+      "pubDate": "Mon, 30 Nov 2026 01:33:51 GMT",
       "description": "Comments"
     }
   ]
