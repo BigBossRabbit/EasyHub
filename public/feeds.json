@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T08:28:45.312Z",
+  "generatedAt": "2026-12-01T02:12:39.178Z",
   "jobs": {
     "stackerNews": [
       {
@@ -78,6 +78,14 @@
     "hrf": {
       "ok": true,
       "jobs": [
+        {
+          "title": "Operations Intern",
+          "url": "https://hrf.org/career/operations-intern/"
+        },
+        {
+          "title": "Director Of Finance",
+          "url": "https://hrf.org/career/director-of-finance/"
+        },
         {
           "title": "Senior Designer",
           "url": "https://hrf.org/career/senior-designer/"
@@ -232,39 +240,21 @@
   ],
   "news": [
     {
-      "title": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy",
-      "link": "https://abcnews.com/Business/wireStory/tiny-caribbean-island-turns-bitcoin-tycoon-save-economy-138516882",
-      "pubDate": "Sun, 29 Nov 2026 21:30:30 GMT",
+      "title": "Bitcoin: The Freedom We Seek, The Fear We Carry",
+      "link": "https://stacker.news/items/1623154",
+      "pubDate": "Mon, 30 Nov 2026 16:56:50 GMT",
       "description": "Comments"
     },
     {
-      "title": "OpenBitcoin.com: A new bitcoin block explorer with guides tools and games",
-      "link": "https://stacker.news/items/1551074",
-      "pubDate": "Wed, 19 Aug 2026 19:44:47 GMT",
+      "title": "Episode 300: Open Beta",
+      "link": "https://stacker.news/items/1623229",
+      "pubDate": "Mon, 30 Nov 2026 20:40:22 GMT",
       "description": "Comments"
     },
     {
-      "title": "Liquid sees almost 2000 BTC in pegouts",
-      "link": "https://x.com/mononautical/status/2127201628784853101",
-      "pubDate": "Mon, 30 Nov 2026 05:27:03 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Nirvati - The secure way to run your node",
-      "link": "https://stacker.news/items/1622773",
-      "pubDate": "Sun, 29 Nov 2026 22:48:44 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Every call - Scott Aaronson",
-      "link": "https://scottaaronson.blog/?p=10387",
-      "pubDate": "Sun, 29 Nov 2026 18:07:37 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Review of David Berri&apos;s Sports Economics, Ch. 3 &quot;For Money or Glory?&quot;",
-      "link": "https://stacker.news/items/1622592",
-      "pubDate": "Sun, 29 Nov 2026 15:40:42 GMT",
+      "title": "~Christianity is back up :)",
+      "link": "https://stacker.news/items/1623222",
+      "pubDate": "Mon, 30 Nov 2026 20:14:51 GMT",
       "description": "Comments"
     },
     {
@@ -274,21 +264,39 @@
       "description": "Comments"
     },
     {
-      "title": "How did you spend your childhood summers?",
-      "link": "https://stacker.news/items/1622675",
-      "pubDate": "Sun, 29 Nov 2026 18:52:11 GMT",
+      "title": "America’s Great Wealth Migration",
+      "link": "https://www.wsj.com/opinion/america-wealth-migration-states-taxes-cb28e6f5?st=mXU3MV&amp;reflink=desktopwebshare_permalink",
+      "pubDate": "Tue, 01 Dec 2026 01:47:53 GMT",
       "description": "Comments"
     },
     {
-      "title": "The Bitcoin Faucet is Back - jack",
-      "link": "https://btc.day/",
-      "pubDate": "Fri, 03 Apr 2026 16:31:30 GMT",
+      "title": "We Can Build Our Way Out of the Demographic Doomscroll (CapX, Joseph Dinnage)",
+      "link": "https://capx.co/we-can-build-our-way-out-of-the-demographic-doomscroll",
+      "pubDate": "Mon, 30 Nov 2026 15:36:18 GMT",
       "description": "Comments"
     },
     {
-      "title": "On the Holy Spirit, the Artist and the Sage",
-      "link": "https://stacker.news/items/1622813",
-      "pubDate": "Mon, 30 Nov 2026 01:33:51 GMT",
+      "title": "Philipp Emanuel Weidmann abandons &quot;Heretic&quot; development and is found dead",
+      "link": "https://www.freepressjournal.in/bhopal/41-year-old-german-it-engineer-found-dead-inside-locked-room-in-bhopal-police-probe-circumstances-and-possible-marital-discord",
+      "pubDate": "Mon, 30 Nov 2026 23:09:58 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Panscia: sell what you know to AI agents, paid over Lightning to your own wallet",
+      "link": "https://stacker.news/items/1623376",
+      "pubDate": "Tue, 01 Dec 2026 01:42:06 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Oh Jensen. Where the World&apos;s True Market Cap Value Is (Money Stuff, Matt Levine)",
+      "link": "https://www.bloomberg.com/opinion/newsletters/2026-11-23/jensen-s-candor-is-satisfactory-now",
+      "pubDate": "Tue, 24 Nov 2026 00:42:33 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "It&apos;s here and you can hold it in your hands ~ 🙌🏻 ~ SNZ #76!",
+      "link": "https://pay.zaprite.com/pl_QFIqUc7wvG",
+      "pubDate": "Mon, 30 Nov 2026 23:27:33 GMT",
       "description": "Comments"
     }
   ]
