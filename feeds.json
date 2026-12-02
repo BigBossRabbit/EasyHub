@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:12:39.178Z",
+  "generatedAt": "2026-12-02T02:39:50.129Z",
   "jobs": {
     "stackerNews": [
       {
@@ -115,6 +115,18 @@
   },
   "bounties": [
     {
+      "id": 2013755910,
+      "title": "Disconnect button draws view / UX issues with connected modal",
+      "url": "https://github.com/getAlby/bitcoin-connect/issues/131",
+      "kind": "first issue",
+      "repo": "getAlby/bitcoin-connect",
+      "labels": [
+        "good first issue"
+      ],
+      "amount": null,
+      "createdAt": "2023-11-28T06:35:12Z"
+    },
+    {
       "id": 2027068309,
       "title": "Minor borders/transparency update",
       "url": "https://github.com/getAlby/bitcoin-connect/issues/144",
@@ -149,18 +161,6 @@
       ],
       "amount": null,
       "createdAt": "2026-03-18T11:40:02Z"
-    },
-    {
-      "id": 1870844341,
-      "title": "Reduce bundle size",
-      "url": "https://github.com/getAlby/bitcoin-connect/issues/45",
-      "kind": "first issue",
-      "repo": "getAlby/bitcoin-connect",
-      "labels": [
-        "good first issue"
-      ],
-      "amount": null,
-      "createdAt": "2023-08-29T04:09:49Z"
     },
     {
       "id": 2978067364,
@@ -240,63 +240,63 @@
   ],
   "news": [
     {
-      "title": "Bitcoin: The Freedom We Seek, The Fear We Carry",
-      "link": "https://stacker.news/items/1623154",
-      "pubDate": "Mon, 30 Nov 2026 16:56:50 GMT",
+      "title": "Open Letter to Block, Inc.: Please Reconsider Your Relationship with Lightspark",
+      "link": "https://x.com/MegalithicBTC/status/2127830721234698452",
+      "pubDate": "Tue, 01 Dec 2026 18:29:43 GMT",
       "description": "Comments"
     },
     {
-      "title": "Episode 300: Open Beta",
-      "link": "https://stacker.news/items/1623229",
-      "pubDate": "Mon, 30 Nov 2026 20:40:22 GMT",
+      "title": "James Pierog: Co-Founder and CEO of Glimpse — AMA",
+      "link": "https://stacker.news/items/1623680",
+      "pubDate": "Tue, 01 Dec 2026 15:34:44 GMT",
       "description": "Comments"
     },
     {
-      "title": "~Christianity is back up :)",
-      "link": "https://stacker.news/items/1623222",
-      "pubDate": "Mon, 30 Nov 2026 20:14:51 GMT",
+      "title": "₿OSS Challenge 2027 | See What You&apos;d Bring to Bitcoin",
+      "link": "https://bosschallenge.xyz/?ref=bdp-stackernews",
+      "pubDate": "Tue, 01 Dec 2026 15:34:18 GMT",
       "description": "Comments"
     },
     {
-      "title": "Taprim: Build and analyze custom Taproot spending conditions",
-      "link": "https://stacker.news/items/1622084",
-      "pubDate": "Sat, 28 Nov 2026 07:45:18 GMT",
+      "title": "UPGRADE: Braiins OS 26.11 is live 🔥",
+      "link": "https://stacker.news/items/1623765",
+      "pubDate": "Tue, 01 Dec 2026 17:12:49 GMT",
       "description": "Comments"
     },
     {
-      "title": "America’s Great Wealth Migration",
-      "link": "https://www.wsj.com/opinion/america-wealth-migration-states-taxes-cb28e6f5?st=mXU3MV&amp;reflink=desktopwebshare_permalink",
-      "pubDate": "Tue, 01 Dec 2026 01:47:53 GMT",
+      "title": "[GIVEAWAY] The faucet gets a new event.",
+      "link": "https://getfountainofyouth.net",
+      "pubDate": "Wed, 02 Dec 2026 00:33:26 GMT",
       "description": "Comments"
     },
     {
-      "title": "We Can Build Our Way Out of the Demographic Doomscroll (CapX, Joseph Dinnage)",
-      "link": "https://capx.co/we-can-build-our-way-out-of-the-demographic-doomscroll",
-      "pubDate": "Mon, 30 Nov 2026 15:36:18 GMT",
+      "title": "OpenBitcoin.com: A new bitcoin block explorer with guides tools and games",
+      "link": "https://stacker.news/items/1551074",
+      "pubDate": "Wed, 19 Aug 2026 19:44:47 GMT",
       "description": "Comments"
     },
     {
-      "title": "Philipp Emanuel Weidmann abandons &quot;Heretic&quot; development and is found dead",
-      "link": "https://www.freepressjournal.in/bhopal/41-year-old-german-it-engineer-found-dead-inside-locked-room-in-bhopal-police-probe-circumstances-and-possible-marital-discord",
-      "pubDate": "Mon, 30 Nov 2026 23:09:58 GMT",
+      "title": "What Are Children For? Why Do Ppl Have/Don&apos;t Have Kids? (Brooks, The Atlantic)",
+      "link": "https://www.theatlantic.com/podcasts/2026/11/why-have-kids/689548/",
+      "pubDate": "Tue, 01 Dec 2026 18:06:39 GMT",
       "description": "Comments"
     },
     {
-      "title": "Panscia: sell what you know to AI agents, paid over Lightning to your own wallet",
-      "link": "https://stacker.news/items/1623376",
-      "pubDate": "Tue, 01 Dec 2026 01:42:06 GMT",
+      "title": "The Maths of Alpha and Beta, How Private Credit is Mostly Fake (FT, Alphaville)",
+      "link": "https://www.ft.com/content/364fece7-4303-4ed9-afc9-47e953bd4e9f",
+      "pubDate": "Tue, 01 Dec 2026 17:40:57 GMT",
       "description": "Comments"
     },
     {
-      "title": "Oh Jensen. Where the World&apos;s True Market Cap Value Is (Money Stuff, Matt Levine)",
-      "link": "https://www.bloomberg.com/opinion/newsletters/2026-11-23/jensen-s-candor-is-satisfactory-now",
-      "pubDate": "Tue, 24 Nov 2026 00:42:33 GMT",
+      "title": "The Oracle of Omaha Has Died, Warren Buffet Passes Away At 96",
+      "link": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d?st=KLN74q%20https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d?st=KLN74q",
+      "pubDate": "Tue, 01 Dec 2026 23:12:39 GMT",
       "description": "Comments"
     },
     {
-      "title": "It&apos;s here and you can hold it in your hands ~ 🙌🏻 ~ SNZ #76!",
-      "link": "https://pay.zaprite.com/pl_QFIqUc7wvG",
-      "pubDate": "Mon, 30 Nov 2026 23:27:33 GMT",
+      "title": "Have you ever come close to being a victim of human trafficking?",
+      "link": "https://stacker.news/items/1624054",
+      "pubDate": "Wed, 02 Dec 2026 00:44:47 GMT",
       "description": "Comments"
     }
   ]
