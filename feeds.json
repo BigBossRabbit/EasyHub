@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T07:52:22.701Z",
+  "generatedAt": "2026-12-05T20:32:47.270Z",
   "jobs": {
     "stackerNews": [
       {
@@ -232,9 +232,45 @@
   ],
   "news": [
     {
-      "title": "The Russian billionaire with a secret stake in Tether - FT",
-      "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13",
-      "pubDate": "Sun, 29 Nov 2026 14:52:01 GMT",
+      "title": "The call to action - and a plan.",
+      "link": "https://stacker.news/items/1626323",
+      "pubDate": "Sat, 05 Dec 2026 18:34:00 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "The Progress Empire Strikes Back! Jeremy Horpedahl &amp; the state of Human Progress",
+      "link": "https://stacker.news/items/1626297",
+      "pubDate": "Sat, 05 Dec 2026 17:35:04 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "A Lodging for Wayfaring Men Book Club: Chapter 5",
+      "link": "https://stacker.news/items/1626281",
+      "pubDate": "Sat, 05 Dec 2026 16:57:23 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Coinos: hot wallet keys stolen, service has moved to a new hot wallet",
+      "link": "https://sec.21ideas.org/en/incidents/coinos-2026-12-05-security-alert/",
+      "pubDate": "Sat, 05 Dec 2026 06:03:31 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Parasites, Pensions... and What If We Just Buy Stonks?! (FT, Toby Nangle)",
+      "link": "https://www.ft.com/content/c4f00955-c593-48d6-9d7f-2d4e86bcb561",
+      "pubDate": "Sat, 05 Dec 2026 15:13:44 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Yale + NYU Researchers Sent QC Secure BTC Transaction - Panic Cancelled?",
+      "link": "https://x.com/pete_rizzo_/status/2129205397953319250",
+      "pubDate": "Sat, 05 Dec 2026 17:53:12 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Bitcoin + Roth IRA",
+      "link": "https://stacker.news/items/1626320",
+      "pubDate": "Sat, 05 Dec 2026 18:28:47 GMT",
       "description": "Comments"
     },
     {
@@ -244,51 +280,15 @@
       "description": "Comments"
     },
     {
-      "title": "Two Weeks to Flatten the Elliptic Curve. Safe and Effective PQ Upgrades.",
-      "link": "https://www.giacomozucco.com/two-weeks-to-flatten-the-elliptic-curve/",
-      "pubDate": "Thu, 03 Dec 2026 23:22:49 GMT",
+      "title": "Two intact royal tombs discovered in Guatemalan jungle",
+      "link": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
+      "pubDate": "Sat, 05 Dec 2026 18:14:36 GMT",
       "description": "Comments"
     },
     {
-      "title": "Licash: Bitcoin ecash with a unilateral exit",
-      "link": "https://github.com/lichenbtc-org/licash",
-      "pubDate": "Fri, 04 Dec 2026 20:24:42 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography - Schneier on Security",
-      "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "pubDate": "Fri, 04 Dec 2026 18:38:38 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "PSA: Bitcoin Well platforms offline after cyberattack",
-      "link": "https://stacker.news/items/1626000",
-      "pubDate": "Sat, 05 Dec 2026 02:37:43 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "What are you looking forward to?",
-      "link": "https://stacker.news/items/1625789",
-      "pubDate": "Fri, 04 Dec 2026 20:50:59 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "MSTY Payout #66: The Secret Stake Takes the Week",
-      "link": "https://stacker.news/items/1626027",
-      "pubDate": "Sat, 05 Dec 2026 03:18:33 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "PQSB - EspressoSystems",
-      "link": "https://github.com/EspressoSystems/PQSB",
-      "pubDate": "Fri, 04 Dec 2026 21:44:07 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Swap BTC to XMR wallet-to-wallet, no exchange account (our press release)",
-      "link": "https://www.nichemarket.co.za/blog/press-releases/btc-monero-swaps",
-      "pubDate": "Sat, 05 Dec 2026 07:32:22 GMT",
+      "title": "They put a bike on Nostr - LNBits",
+      "link": "https://www.youtube.com/watch?v=N2XEQ6TSRN4",
+      "pubDate": "Sat, 05 Dec 2026 11:05:44 GMT",
       "description": "Comments"
     }
   ]
