@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:53:34.968Z",
+  "generatedAt": "2026-12-05T07:52:22.701Z",
   "jobs": {
     "stackerNews": [
       {
@@ -232,6 +232,18 @@
   ],
   "news": [
     {
+      "title": "The Russian billionaire with a secret stake in Tether - FT",
+      "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13",
+      "pubDate": "Sun, 29 Nov 2026 14:52:01 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "A Lesson in Digital Fool’s Gold | WSJ",
+      "link": "https://www.wsj.com/opinion/bitcoin-crypto-stockpile-donald-trump-nsa-4ae93b20?st=KzefPC&amp;reflink=desktopwebshare_permalink",
+      "pubDate": "Sat, 05 Dec 2026 03:08:19 GMT",
+      "description": "Comments"
+    },
+    {
       "title": "Two Weeks to Flatten the Elliptic Curve. Safe and Effective PQ Upgrades.",
       "link": "https://www.giacomozucco.com/two-weeks-to-flatten-the-elliptic-curve/",
       "pubDate": "Thu, 03 Dec 2026 23:22:49 GMT",
@@ -250,45 +262,33 @@
       "description": "Comments"
     },
     {
-      "title": "Love me some Krampus",
-      "link": "https://stacker.news/items/1625622",
-      "pubDate": "Fri, 04 Dec 2026 16:08:41 GMT",
+      "title": "PSA: Bitcoin Well platforms offline after cyberattack",
+      "link": "https://stacker.news/items/1626000",
+      "pubDate": "Sat, 05 Dec 2026 02:37:43 GMT",
       "description": "Comments"
     },
     {
-      "title": "Quantum, STARKs, Changing Consensus - Bitcoin Optech Newsletter #434",
-      "link": "https://bitcoinops.org/en/newsletters/2026/12/04/",
-      "pubDate": "Fri, 04 Dec 2026 13:12:17 GMT",
+      "title": "What are you looking forward to?",
+      "link": "https://stacker.news/items/1625789",
+      "pubDate": "Fri, 04 Dec 2026 20:50:59 GMT",
       "description": "Comments"
     },
     {
-      "title": "The Late Set",
-      "link": "https://stacker.news/items/1625701",
-      "pubDate": "Fri, 04 Dec 2026 18:05:33 GMT",
+      "title": "MSTY Payout #66: The Secret Stake Takes the Week",
+      "link": "https://stacker.news/items/1626027",
+      "pubDate": "Sat, 05 Dec 2026 03:18:33 GMT",
       "description": "Comments"
     },
     {
-      "title": "How to make other people say &quot;Bitcoin&quot;?",
-      "link": "https://stacker.news/items/1625698",
-      "pubDate": "Fri, 04 Dec 2026 18:04:18 GMT",
+      "title": "PQSB - EspressoSystems",
+      "link": "https://github.com/EspressoSystems/PQSB",
+      "pubDate": "Fri, 04 Dec 2026 21:44:07 GMT",
       "description": "Comments"
     },
     {
-      "title": "Why is Fud Irresistible?",
-      "link": "https://stacker.news/items/1625474",
-      "pubDate": "Fri, 04 Dec 2026 13:00:46 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Own Your AI Before It Owns You - David Chaum",
-      "link": "https://ownitbeforeitownsyou.ai/#/beach",
-      "pubDate": "Fri, 04 Dec 2026 13:49:50 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Climate activist dinner party tonight. Wife said no bitcoin. What to do?",
-      "link": "https://stacker.news/items/1625666",
-      "pubDate": "Fri, 04 Dec 2026 17:25:08 GMT",
+      "title": "Swap BTC to XMR wallet-to-wallet, no exchange account (our press release)",
+      "link": "https://www.nichemarket.co.za/blog/press-releases/btc-monero-swaps",
+      "pubDate": "Sat, 05 Dec 2026 07:32:22 GMT",
       "description": "Comments"
     }
   ]
