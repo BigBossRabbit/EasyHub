@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:32:47.270Z",
+  "generatedAt": "2026-12-06T07:38:42.016Z",
   "jobs": {
     "stackerNews": [
       {
@@ -232,9 +232,33 @@
   ],
   "news": [
     {
+      "title": "I&apos;m Brian Hirschfield, aka Fundamentals - Founder of Magic Internet Math - AMA!",
+      "link": "https://stacker.news/items/1626488",
+      "pubDate": "Sun, 06 Dec 2026 01:06:27 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Just a sobering reminder",
+      "link": "https://stacker.news/items/1626599",
+      "pubDate": "Sun, 06 Dec 2026 03:48:49 GMT",
+      "description": "Comments"
+    },
+    {
       "title": "The call to action - and a plan.",
       "link": "https://stacker.news/items/1626323",
       "pubDate": "Sat, 05 Dec 2026 18:34:00 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Cryptography rumors are getting more specific",
+      "link": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+      "pubDate": "Sat, 05 Dec 2026 23:10:01 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Prediction: Bitcoin will fork three or four times over post-quantum",
+      "link": "https://bitcoin-takeover.com/prediction-the-post-quantum-bitcoin-forks/",
+      "pubDate": "Sun, 06 Dec 2026 01:06:49 GMT",
       "description": "Comments"
     },
     {
@@ -244,51 +268,27 @@
       "description": "Comments"
     },
     {
+      "title": "Bitcoin is Overvalued Trash (FT, Madam Toothache)",
+      "link": "https://www.ft.com/content/44e59c50-8197-49a9-a835-f048f0e5b0a5",
+      "pubDate": "Sat, 05 Dec 2026 22:18:29 GMT",
+      "description": "Comments"
+    },
+    {
       "title": "A Lodging for Wayfaring Men Book Club: Chapter 5",
       "link": "https://stacker.news/items/1626281",
       "pubDate": "Sat, 05 Dec 2026 16:57:23 GMT",
       "description": "Comments"
     },
     {
-      "title": "Coinos: hot wallet keys stolen, service has moved to a new hot wallet",
-      "link": "https://sec.21ideas.org/en/incidents/coinos-2026-12-05-security-alert/",
-      "pubDate": "Sat, 05 Dec 2026 06:03:31 GMT",
+      "title": "How much BTC sits behind keys or scripts already on chain (block 975,019)",
+      "link": "https://delvingbitcoin.org/t/how-much-btc-sits-behind-keys-or-scripts-already-on-chain-block-975-019/3088",
+      "pubDate": "Wed, 18 Nov 2026 03:59:35 GMT",
       "description": "Comments"
     },
     {
-      "title": "Parasites, Pensions... and What If We Just Buy Stonks?! (FT, Toby Nangle)",
-      "link": "https://www.ft.com/content/c4f00955-c593-48d6-9d7f-2d4e86bcb561",
-      "pubDate": "Sat, 05 Dec 2026 15:13:44 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Yale + NYU Researchers Sent QC Secure BTC Transaction - Panic Cancelled?",
-      "link": "https://x.com/pete_rizzo_/status/2129205397953319250",
-      "pubDate": "Sat, 05 Dec 2026 17:53:12 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Bitcoin + Roth IRA",
-      "link": "https://stacker.news/items/1626320",
-      "pubDate": "Sat, 05 Dec 2026 18:28:47 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "A Lesson in Digital Fool’s Gold | WSJ",
-      "link": "https://www.wsj.com/opinion/bitcoin-crypto-stockpile-donald-trump-nsa-4ae93b20?st=KzefPC&amp;reflink=desktopwebshare_permalink",
-      "pubDate": "Sat, 05 Dec 2026 03:08:19 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Two intact royal tombs discovered in Guatemalan jungle",
-      "link": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
-      "pubDate": "Sat, 05 Dec 2026 18:14:36 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "They put a bike on Nostr - LNBits",
-      "link": "https://www.youtube.com/watch?v=N2XEQ6TSRN4",
-      "pubDate": "Sat, 05 Dec 2026 11:05:44 GMT",
+      "title": "I love Bitcoin... But it&apos;s over. What a ride.",
+      "link": "https://stacker.news/items/1626394",
+      "pubDate": "Sat, 05 Dec 2026 21:29:46 GMT",
       "description": "Comments"
     }
   ]
