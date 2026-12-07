@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T20:35:05.069Z",
+  "generatedAt": "2026-12-07T08:19:56.007Z",
   "jobs": {
     "stackerNews": [
       {
@@ -107,6 +107,18 @@
   },
   "bounties": [
     {
+      "id": 4094557825,
+      "title": "Update `WhatsNext`page for core plugin terminology changes",
+      "url": "https://github.com/btcpayserver/btcpayserver-doc/issues/1563",
+      "kind": "first issue",
+      "repo": "btcpayserver/btcpayserver-doc",
+      "labels": [
+        "good first issue"
+      ],
+      "amount": null,
+      "createdAt": "2026-03-18T11:40:02Z"
+    },
+    {
       "id": 2013755910,
       "title": "Disconnect button draws view / UX issues with connected modal",
       "url": "https://github.com/getAlby/bitcoin-connect/issues/131",
@@ -141,18 +153,6 @@
       ],
       "amount": null,
       "createdAt": "2026-03-18T11:11:36Z"
-    },
-    {
-      "id": 4094557825,
-      "title": "Update `WhatsNext`page for core plugin terminology changes",
-      "url": "https://github.com/btcpayserver/btcpayserver-doc/issues/1563",
-      "kind": "first issue",
-      "repo": "btcpayserver/btcpayserver-doc",
-      "labels": [
-        "good first issue"
-      ],
-      "amount": null,
-      "createdAt": "2026-03-18T11:40:02Z"
     },
     {
       "id": 2978067364,
@@ -232,15 +232,15 @@
   ],
   "news": [
     {
-      "title": "Capitalism Book Club #7: CHAPTER 4, Slavery as the Highest Stage of Capitalism",
-      "link": "https://stacker.news/items/1626834",
-      "pubDate": "Sun, 06 Dec 2026 19:02:18 GMT",
+      "title": "WASM Arcade: GTA, Minecraft, Arcade &amp; Flash Games Online",
+      "link": "https://wasmarcade.com/",
+      "pubDate": "Sun, 06 Dec 2026 22:14:00 GMT",
       "description": "Comments"
     },
     {
-      "title": "I&apos;m Brian Hirschfield, aka Fundamentals - Founder of Magic Internet Math - AMA!",
-      "link": "https://stacker.news/items/1626488",
-      "pubDate": "Sun, 06 Dec 2026 01:06:27 GMT",
+      "title": "Capitalism Book Club #7: CHAPTER 4, Slavery as the Highest Stage of Capitalism",
+      "link": "https://stacker.news/items/1626834",
+      "pubDate": "Sun, 06 Dec 2026 19:02:18 GMT",
       "description": "Comments"
     },
     {
@@ -250,9 +250,15 @@
       "description": "Comments"
     },
     {
-      "title": "Opinions On Start9 RISC-V Router?",
-      "link": "https://stacker.news/items/1626765",
-      "pubDate": "Sun, 06 Dec 2026 15:54:21 GMT",
+      "title": "Pats Trip up the Bills 26-24: My Three Takeways",
+      "link": "https://stacker.news/items/1626983",
+      "pubDate": "Mon, 07 Dec 2026 02:25:15 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Jensen Huang &amp; Open vs Closed Source: by Eric S. Raymond on X",
+      "link": "https://x.com/esrtweet/status/2129681978777600207",
+      "pubDate": "Mon, 07 Dec 2026 01:58:35 GMT",
       "description": "Comments"
     },
     {
@@ -262,33 +268,27 @@
       "description": "Comments"
     },
     {
-      "title": "I&apos;m turning my sci-fi novel into an anime series",
-      "link": "https://stacker.news/items/1626658",
-      "pubDate": "Sun, 06 Dec 2026 11:35:04 GMT",
+      "title": "I&apos;m Brian Hirschfield, aka Fundamentals - Founder of Magic Internet Math - AMA!",
+      "link": "https://stacker.news/items/1626488",
+      "pubDate": "Sun, 06 Dec 2026 01:06:27 GMT",
       "description": "Comments"
     },
     {
-      "title": "Sunday Survey: What&apos;s the most likely reason for the NSA announcement?",
-      "link": "https://stacker.news/items/1626723",
-      "pubDate": "Sun, 06 Dec 2026 13:38:27 GMT",
+      "title": "Daily Discussion Thread ~Music Saloon!",
+      "link": "https://stacker.news/items/1627035",
+      "pubDate": "Mon, 07 Dec 2026 07:18:58 GMT",
       "description": "Comments"
     },
     {
-      "title": "Licash: Bitcoin ecash with a unilateral exit",
-      "link": "https://github.com/lichenbtc-org/licash",
-      "pubDate": "Fri, 04 Dec 2026 20:24:42 GMT",
+      "title": "Opinions On Start9 RISC-V Router?",
+      "link": "https://stacker.news/items/1626765",
+      "pubDate": "Sun, 06 Dec 2026 15:54:21 GMT",
       "description": "Comments"
     },
     {
-      "title": "NBA Emirates Cup Survivor Pool: QF update and SF picks",
-      "link": "https://stacker.news/items/1626742",
-      "pubDate": "Sun, 06 Dec 2026 14:43:56 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Very cool trick play from UTSA",
-      "link": "https://stacker.news/items/1626794",
-      "pubDate": "Sun, 06 Dec 2026 17:23:26 GMT",
+      "title": "Tencent&apos;s open model cracked a 65-year-old X-ray puzzle and showed all its work",
+      "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "pubDate": "Mon, 07 Dec 2026 00:37:52 GMT",
       "description": "Comments"
     }
   ]
