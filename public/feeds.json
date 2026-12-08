@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:04:15.009Z",
+  "generatedAt": "2026-12-08T18:32:59.277Z",
   "jobs": {
     "stackerNews": [
       {
@@ -232,63 +232,63 @@
   ],
   "news": [
     {
+      "title": "AMA: vnprc developer of Hashpool - ecash powered mining pool",
+      "link": "https://stacker.news/items/1627786",
+      "pubDate": "Tue, 08 Dec 2026 16:05:33 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Legally Avoiding Taxes is &quot;Tax Murder&quot;, Jensen Style (NYT, Jesse Drucker)",
+      "link": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+      "pubDate": "Tue, 08 Dec 2026 14:57:01 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Block&apos;s Bitkey says attacker accessed 8,708 customer email addresses",
+      "link": "https://x.com/TheBlockCo/status/2130288941077340325",
+      "pubDate": "Tue, 08 Dec 2026 16:54:56 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "🎬 [ #BackPage ] Last week on sports #35",
+      "link": "https://stacker.news/items/1627672",
+      "pubDate": "Tue, 08 Dec 2026 12:33:17 GMT",
+      "description": "Comments"
+    },
+    {
       "title": "My GPU Found a New Generic Security Formula for SPHINCS",
       "link": "https://conduition.io/cryptography/sphincs-security-formula/",
       "pubDate": "Mon, 07 Dec 2026 22:50:38 GMT",
       "description": "Comments"
     },
     {
-      "title": "[Movie Review] NAZA",
-      "link": "https://stacker.news/items/1627485",
-      "pubDate": "Tue, 08 Dec 2026 00:35:53 GMT",
+      "title": "Wages, Not Payroll: Stagnation Everywhere (FT, Robert Armstrong)",
+      "link": "https://www.ft.com/content/ff557d31-9771-42ee-84bf-537e103ec800",
+      "pubDate": "Tue, 08 Dec 2026 14:44:09 GMT",
       "description": "Comments"
     },
     {
-      "title": "Licash web wallet",
-      "link": "https://lichenbtc-org.github.io/licash/",
-      "pubDate": "Mon, 07 Dec 2026 19:44:03 GMT",
+      "title": "Do the tools make the artist?",
+      "link": "https://stacker.news/items/1627711",
+      "pubDate": "Tue, 08 Dec 2026 14:03:51 GMT",
       "description": "Comments"
     },
     {
-      "title": "Peter Wuille&apos;s hyrid elliptic curve - post quantum cryptography proposal",
-      "link": "https://delvingbitcoin.org/t/separate-leaf-types-for-ecc-and-pqc-scripts/3288",
-      "pubDate": "Mon, 07 Dec 2026 22:00:47 GMT",
+      "title": "Cassis integration at the Arkade wallet",
+      "link": "https://arkade.mutinynet.cassis.cash",
+      "pubDate": "Tue, 08 Dec 2026 11:56:12 GMT",
       "description": "Comments"
     },
     {
-      "title": "Now is actually a really good time to *earn* in Bitcoin",
-      "link": "https://stacker.news/items/1627314",
-      "pubDate": "Mon, 07 Dec 2026 18:31:58 GMT",
+      "title": "W.H.O. Agency Links Smoking Cannabis to a Cancer Citing Limited Data (Free Link)",
+      "link": "https://www.nytimes.com/2026/12/07/well/smoking-cannabis-cancer-who.html?unlocked_article_code=1.WVE.BtGc.5T1O30M-dUdU&amp;smid=url-share",
+      "pubDate": "Tue, 08 Dec 2026 17:44:04 GMT",
       "description": "Comments"
     },
     {
       "title": "A Design for a Bitcoin Cryptography Upgrade - Bitcoin Core",
       "link": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338",
       "pubDate": "Tue, 08 Dec 2026 00:56:19 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "After All-Time High, We Burn It All Down",
-      "link": "https://stacker.news/items/1627431",
-      "pubDate": "Mon, 07 Dec 2026 22:10:56 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "MNF- Cowboys vs Seahawks Discussion Thread",
-      "link": "https://stacker.news/items/1627511",
-      "pubDate": "Tue, 08 Dec 2026 01:13:40 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "College Football Playoff Points Challenge",
-      "link": "https://stacker.news/items/1627389",
-      "pubDate": "Mon, 07 Dec 2026 20:45:19 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "The SN Daily Putt #209: Play, Putt, Score, ZAP!⚡️⛳️",
-      "link": "https://stacker.news/items/1627099",
-      "pubDate": "Mon, 07 Dec 2026 10:28:24 GMT",
       "description": "Comments"
     }
   ]
