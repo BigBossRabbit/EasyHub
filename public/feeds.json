@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T11:29:26.021Z",
+  "generatedAt": "2026-12-10T03:08:21.660Z",
   "jobs": {
     "stackerNews": [
       {
@@ -107,6 +107,32 @@
   },
   "bounties": [
     {
+      "id": 5338640606,
+      "title": "Missing MAX_STANDARD_TX_WEIGHT check produces unrelayable txs",
+      "url": "https://github.com/bitcoindevkit/bdk_wallet/issues/543",
+      "kind": "first issue",
+      "repo": "bitcoindevkit/bdk_wallet",
+      "labels": [
+        "good first issue",
+        "bug"
+      ],
+      "amount": null,
+      "createdAt": "2026-09-03T15:52:57Z"
+    },
+    {
+      "id": 5338264924,
+      "title": "Wallet signing may finalize invalid pre-seeded signatures and return Ok(true)",
+      "url": "https://github.com/bitcoindevkit/bdk_wallet/issues/542",
+      "kind": "first issue",
+      "repo": "bitcoindevkit/bdk_wallet",
+      "labels": [
+        "good first issue",
+        "bug"
+      ],
+      "amount": null,
+      "createdAt": "2026-09-03T15:13:40Z"
+    },
+    {
       "id": 4094557825,
       "title": "Update `WhatsNext`page for core plugin terminology changes",
       "url": "https://github.com/btcpayserver/btcpayserver-doc/issues/1563",
@@ -153,31 +179,6 @@
       ],
       "amount": null,
       "createdAt": "2026-03-18T11:11:36Z"
-    },
-    {
-      "id": 2978067364,
-      "title": "Allow bump fee on transactions without RBF sequence",
-      "url": "https://github.com/bitcoindevkit/bdk_wallet/issues/65",
-      "kind": "first issue",
-      "repo": "bitcoindevkit/bdk_wallet",
-      "labels": [
-        "good first issue"
-      ],
-      "amount": null,
-      "createdAt": "2024-10-18T19:08:11Z"
-    },
-    {
-      "id": 2978063966,
-      "title": "Verify network consistency between chain genesis and descriptors",
-      "url": "https://github.com/bitcoindevkit/bdk_wallet/issues/46",
-      "kind": "first issue",
-      "repo": "bitcoindevkit/bdk_wallet",
-      "labels": [
-        "good first issue",
-        "audit"
-      ],
-      "amount": null,
-      "createdAt": "2024-11-14T05:05:22Z"
     },
     {
       "id": 5503048425,
@@ -232,63 +233,63 @@
   ],
   "news": [
     {
-      "title": "Episode 305: Model Torrents",
-      "link": "https://stacker.news/items/1628200",
-      "pubDate": "Wed, 09 Dec 2026 06:44:34 GMT",
+      "title": "Free 10,000 sats on Glimpse: Code GLIMPSE10",
+      "link": "https://glimpse.markets/",
+      "pubDate": "Wed, 09 Dec 2026 20:05:57 GMT",
       "description": "Comments"
     },
     {
-      "title": "Giving an AI agent its own wallet without giving it your keys (Zappi waitlist)",
-      "link": "https://stacker.news/items/1628243",
-      "pubDate": "Wed, 09 Dec 2026 11:21:29 GMT",
+      "title": "Our car got hit",
+      "link": "https://stacker.news/items/1628573",
+      "pubDate": "Wed, 09 Dec 2026 21:34:59 GMT",
       "description": "Comments"
     },
     {
-      "title": "I grow cacti, never coded, and built a self-custody Android Bitcoin wallet",
-      "link": "https://stacker.news/items/1628006",
-      "pubDate": "Tue, 08 Dec 2026 21:15:17 GMT",
+      "title": "Told to find Planet 9, Claude found a new 700-900 km dwarf planet in 5 hours",
+      "link": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "pubDate": "Thu, 10 Dec 2026 00:09:37 GMT",
       "description": "Comments"
     },
     {
-      "title": "SN release: ui refactor",
-      "link": "https://stacker.news/items/1627969",
-      "pubDate": "Tue, 08 Dec 2026 20:11:22 GMT",
+      "title": "Tripwire",
+      "link": "https://stacker.news/items/1628202",
+      "pubDate": "Wed, 09 Dec 2026 07:11:09 GMT",
       "description": "Comments"
     },
     {
-      "title": "AMA: vnprc developer of Hashpool - ecash powered mining pool",
-      "link": "https://stacker.news/items/1627786",
-      "pubDate": "Tue, 08 Dec 2026 16:05:33 GMT",
+      "title": "&quot;Choose your own adventure&quot; approach to cryptography - Matt Corallo",
+      "link": "https://x.com/TheBlueMatt/status/2130673100710924623",
+      "pubDate": "Wed, 09 Dec 2026 17:53:31 GMT",
       "description": "Comments"
     },
     {
-      "title": "Beyond Abliteration: Surgical Uncensoring for Reasoning Models | Spellbreaker",
-      "link": "https://spellbreak.ai/blog/how-spellbreaker-works/",
-      "pubDate": "Wed, 09 Dec 2026 03:11:22 GMT",
+      "title": "Data Center Construction Starts Hit a Record 1M BTC in October",
+      "link": "https://news.constructconnect.com/december-2026-data-center-report-construction-starts-hit-monthly-record-high-reach-28-of-us-nonresidential-building",
+      "pubDate": "Wed, 09 Dec 2026 21:33:44 GMT",
       "description": "Comments"
     },
     {
-      "title": "Rearden, l-henri, Abubakar, Kamilla - Bitcoin Optech Newsletter #434 Podcast",
-      "link": "https://bitcoinops.org/en/podcast/2026/12/08/",
-      "pubDate": "Tue, 08 Dec 2026 23:27:12 GMT",
+      "title": "The Rising Sun- Season 3, Episode 13",
+      "link": "https://stacker.news/items/1628622",
+      "pubDate": "Thu, 10 Dec 2026 01:00:49 GMT",
       "description": "Comments"
     },
     {
-      "title": "SN has GEO clout",
-      "link": "https://stacker.news/items/1628197",
-      "pubDate": "Wed, 09 Dec 2026 06:31:15 GMT",
+      "title": "SHRINCSNET - Bitcoin Post-Quantum Signet Test Network",
+      "link": "https://shrincsnet.com/",
+      "pubDate": "Wed, 09 Dec 2026 20:02:52 GMT",
       "description": "Comments"
     },
     {
-      "title": "Post-quantum bitcoin won&apos;t be bitcoin",
-      "link": "https://stacker.news/items/1628125",
-      "pubDate": "Wed, 09 Dec 2026 01:49:26 GMT",
+      "title": "Tx-Spy: /Metrika-Bitnodes:0.1/ on AWS",
+      "link": "https://bnoc.xyz/t/tx-spy-metrika-bitnodes-0-1-on-aws/244",
+      "pubDate": "Wed, 09 Dec 2026 05:22:07 GMT",
       "description": "Comments"
     },
     {
-      "title": "Formally detecting logical errors in US law",
-      "link": "https://lexifina.com/blog/logical-errors-in-us-law",
-      "pubDate": "Tue, 08 Dec 2026 22:24:13 GMT",
+      "title": "Navy Reports 14 Suicides and 124 Attempts Across 9 Carrier Strike Groups in 2026",
+      "link": "https://stacker.news/items/1628556",
+      "pubDate": "Wed, 09 Dec 2026 21:04:25 GMT",
       "description": "Comments"
     }
   ]
