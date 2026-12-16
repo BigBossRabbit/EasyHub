@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:37:32.432Z",
+  "generatedAt": "2026-12-16T21:06:40.936Z",
   "jobs": {
     "stackerNews": [
       {
@@ -233,51 +233,39 @@
   ],
   "news": [
     {
-      "title": "Capitalism Book Club #8: CHAPTER 5, Intense Industry...and the Chocolate Theory",
-      "link": "https://stacker.news/items/1631531",
-      "pubDate": "Tue, 15 Dec 2026 22:53:19 GMT",
+      "title": "Affluent Cash Maxxers Chase Savings-Account Rates Instead of Stocks - Bloomberg",
+      "link": "https://www.bloomberg.com/news/features/2026-12-16/-cash-maxxers-chase-banks-and-bonuses-to-avoid-high-rates-risky-assets?srnd=homepage-americas",
+      "pubDate": "Wed, 16 Dec 2026 18:06:05 GMT",
       "description": "Comments"
     },
     {
-      "title": "The fire alarm is ringing: what should Bitcoin do? - Peter Zafonte",
-      "link": "https://pzafonte.dev/blog/the-fire-alarm-is-ringing/",
-      "pubDate": "Tue, 15 Dec 2026 19:40:59 GMT",
+      "title": "Some Progress on the Discrete Logarithm Problem · Kaiyi Zhang",
+      "link": "https://www.kaiyizhang.com/articles/discrete-logarithms.html",
+      "pubDate": "Wed, 16 Dec 2026 20:50:45 GMT",
       "description": "Comments"
     },
     {
-      "title": "Craig Raw, mutatrum, and Jarol  - Bitcoin Optech Newsletter #435 Recap Podcast",
-      "link": "https://bitcoinops.org/en/podcast/2026/12/15/",
-      "pubDate": "Tue, 15 Dec 2026 20:54:51 GMT",
+      "title": "&quot;What Should My Children Do?&quot; AI Musings and Book Review (WSJ, Sam Arbesman)",
+      "link": "https://www.wsj.com/arts-culture/books/what-should-my-children-do-review-real-education-in-the-age-of-ai-86a5dc4d",
+      "pubDate": "Wed, 16 Dec 2026 19:27:17 GMT",
       "description": "Comments"
     },
     {
-      "title": "Goldfish — $20 bitcoin signer that stores nothing",
-      "link": "https://stacker.news/items/1631211",
-      "pubDate": "Tue, 15 Dec 2026 14:01:37 GMT",
+      "title": "‘We’re Dead Persons Walking’: The Age of the Tenured Professor Is Ending",
+      "link": "https://www.wsj.com/us-news/education/us-college-university-tenure-track-8c029ef2?st=Kwe1Jh&amp;reflink=desktopwebshare_permalink",
+      "pubDate": "Wed, 16 Dec 2026 15:22:44 GMT",
       "description": "Comments"
     },
     {
-      "title": "🎬 [ #BackPage ] Last week on sports #36",
-      "link": "https://stacker.news/items/1631177",
-      "pubDate": "Tue, 15 Dec 2026 12:32:51 GMT",
+      "title": "UI improvement idea for Stacker News",
+      "link": "https://stacker.news/items/1631976",
+      "pubDate": "Wed, 16 Dec 2026 18:20:42 GMT",
       "description": "Comments"
     },
     {
-      "title": "New lean proof claims first publicly-known sub-exponential attack against ECDLP",
-      "link": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-      "pubDate": "Wed, 16 Dec 2026 03:54:48 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Santa Baby - Arthur Hayes",
-      "link": "https://cryptohayes.substack.com/p/santa-baby",
-      "pubDate": "Tue, 15 Dec 2026 22:49:41 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "How important is price as a measure of bitcoin success / failure?",
-      "link": "https://stacker.news/items/1631393",
-      "pubDate": "Tue, 15 Dec 2026 18:58:14 GMT",
+      "title": "The best movie posters of 2026",
+      "link": "https://creativereview.co.uk/article/the-best-movie-posters-of-the-year-2026/48m9svab0kcb9xq8pnxyqs9145",
+      "pubDate": "Wed, 16 Dec 2026 19:54:59 GMT",
       "description": "Comments"
     },
     {
@@ -287,9 +275,21 @@
       "description": "Comments"
     },
     {
-      "title": "What If Satoshi&apos;s Coins Move?",
-      "link": "https://stacker.news/items/1631523",
-      "pubDate": "Tue, 15 Dec 2026 22:44:54 GMT",
+      "title": "Scruplex seeks new operator",
+      "link": "https://stacker.news/items/1631921",
+      "pubDate": "Wed, 16 Dec 2026 16:49:11 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Coleman Hughes: What It Would Take for Me to Believe in God (TFP)",
+      "link": "https://www.thefp.com/p/coleman-hughes-god-belief-religion",
+      "pubDate": "Wed, 16 Dec 2026 13:11:48 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "The fire alarm is ringing: what should Bitcoin do? - Peter Zafonte",
+      "link": "https://pzafonte.dev/blog/the-fire-alarm-is-ringing/",
+      "pubDate": "Tue, 15 Dec 2026 19:40:59 GMT",
       "description": "Comments"
     }
   ]
