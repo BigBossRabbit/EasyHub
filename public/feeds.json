@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:10:52.168Z",
+  "generatedAt": "2026-12-17T22:08:10.438Z",
   "jobs": {
     "stackerNews": [
       {
@@ -233,39 +233,21 @@
   ],
   "news": [
     {
-      "title": "Bark Shield: End-to-end private payments on top of Ark (bark)",
-      "link": "https://github.com/notnout/bark-shield",
-      "pubDate": "Wed, 16 Dec 2026 23:45:25 GMT",
+      "title": "Everything Is Gambling, Jane Street Version (Bloomberg, Matt Levine)",
+      "link": "https://www.bloomberg.com/opinion/newsletters/2026-12-15/jane-street-s-us-options-trade-is-good-too",
+      "pubDate": "Thu, 17 Dec 2026 21:23:31 GMT",
       "description": "Comments"
     },
     {
-      "title": "Silent Upgrade • Haleen",
-      "link": "https://wavlake.com/track/1ae2deef-4ae1-4910-b587-1c895061aa7c",
-      "pubDate": "Thu, 17 Sep 2026 08:12:57 GMT",
+      "title": "Latest Strikes Comeback - #43 to #50 - October to December",
+      "link": "https://stacker.news/items/1632522",
+      "pubDate": "Thu, 17 Dec 2026 18:45:50 GMT",
       "description": "Comments"
     },
     {
-      "title": "Daily Discussion Thread ~Music Saloon!",
-      "link": "https://stacker.news/items/1632260",
-      "pubDate": "Thu, 17 Dec 2026 08:52:54 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Internet Friends - xkcd",
-      "link": "https://xkcd.com/3338/",
-      "pubDate": "Wed, 16 Dec 2026 21:53:21 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "My daughter the budding linguist",
-      "link": "https://stacker.news/items/1632309",
-      "pubDate": "Thu, 17 Dec 2026 11:27:55 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Licash: ecash with a unilateral exit to Bitcoin - Delving Bitcoin",
-      "link": "https://delvingbitcoin.org/t/licash-ecash-with-a-unilateral-exit-to-bitcoin/3742",
-      "pubDate": "Wed, 16 Dec 2026 14:04:35 GMT",
+      "title": "Printed Writing Returns! (WSJ Free Expression, James Meigs)",
+      "link": "https://www.wsj.com/opinion/free-expression/print-publishing-lives-on-f2fa96a7",
+      "pubDate": "Thu, 17 Dec 2026 20:43:02 GMT",
       "description": "Comments"
     },
     {
@@ -275,21 +257,39 @@
       "description": "Comments"
     },
     {
-      "title": "Super Thursday: BoE and ECB decide today, and the ECB is set to hike",
-      "link": "https://stacker.news/items/1632239",
-      "pubDate": "Thu, 17 Dec 2026 07:09:30 GMT",
+      "title": "Node.js — Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+      "link": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+      "pubDate": "Thu, 17 Dec 2026 20:20:00 GMT",
       "description": "Comments"
     },
     {
-      "title": "The SN Daily Putt #219: Play, Putt, Score, ZAP!⚡️⛳️",
-      "link": "https://stacker.news/items/1632280",
-      "pubDate": "Thu, 17 Dec 2026 10:01:49 GMT",
+      "title": "Tokenization - ELI5",
+      "link": "https://stacker.news/items/1632511",
+      "pubDate": "Thu, 17 Dec 2026 18:22:26 GMT",
       "description": "Comments"
     },
     {
-      "title": "Some Progress on the Discrete Logarithm Problem · Kaiyi Zhang",
-      "link": "https://www.kaiyizhang.com/articles/discrete-logarithms.html",
-      "pubDate": "Wed, 16 Dec 2026 20:50:45 GMT",
+      "title": "Andy Burnham to ban children from owning smartphones in his &apos;plan for Britain&apos;",
+      "link": "https://www.itv.com/news/2026-12-16/andy-burnham-to-ban-children-from-owning-smartphones-in-his-plan-for-britain",
+      "pubDate": "Thu, 17 Dec 2026 19:47:44 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Interactive Fan Map Charts All 2,358 Grateful Dead Shows From 1965 To 1995",
+      "link": "https://www.jambase.com/article/grateful-dead-touring-map-interactive",
+      "pubDate": "Thu, 17 Dec 2026 16:46:41 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Model release: Psionic Qwen 4 Abliterated 1217 (#1 SOTA)",
+      "link": "https://stacker.news/items/1632579",
+      "pubDate": "Thu, 17 Dec 2026 20:13:32 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "why computers are bad at adding 0.1 + 0.2",
+      "link": "https://0.30000000000000004.com/",
+      "pubDate": "Thu, 17 Dec 2026 18:53:18 GMT",
       "description": "Comments"
     }
   ]
