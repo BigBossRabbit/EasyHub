@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:27:41.960Z",
+  "generatedAt": "2026-12-18T12:51:04.187Z",
   "jobs": {
     "stackerNews": [
       {
@@ -233,9 +233,21 @@
   ],
   "news": [
     {
+      "title": "Episode 307: Psionic Code",
+      "link": "https://stacker.news/items/1632796",
+      "pubDate": "Fri, 18 Dec 2026 06:14:16 GMT",
+      "description": "Comments"
+    },
+    {
       "title": "Rough consensus is easy to attack.",
       "link": "https://stacker.news/items/1632734",
       "pubDate": "Fri, 18 Dec 2026 02:22:51 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "SN release: refine sidebar, new font, better grays, dropdowns, drawers on mobile",
+      "link": "https://stacker.news/items/1632690",
+      "pubDate": "Fri, 18 Dec 2026 00:40:42 GMT",
       "description": "Comments"
     },
     {
@@ -251,45 +263,33 @@
       "description": "Comments"
     },
     {
-      "title": "SN release: refine sidebar, new font, better grays, dropdowns, drawers on mobile",
-      "link": "https://stacker.news/items/1632690",
-      "pubDate": "Fri, 18 Dec 2026 00:40:42 GMT",
+      "title": "Biggest Channel Opened Today (4.5 BTC) + New Node Spotlight (033ebb937c60f860c…)",
+      "link": "https://stacker.news/items/1632381",
+      "pubDate": "Thu, 17 Dec 2026 14:41:47 GMT",
       "description": "Comments"
     },
     {
-      "title": "Everything Is Gambling, Jane Street Version (Bloomberg, Matt Levine)",
-      "link": "https://www.bloomberg.com/opinion/newsletters/2026-12-15/jane-street-s-us-options-trade-is-good-too",
-      "pubDate": "Thu, 17 Dec 2026 21:23:31 GMT",
+      "title": "Daily Discussion Thread ~Music Saloon!",
+      "link": "https://stacker.news/items/1632824",
+      "pubDate": "Fri, 18 Dec 2026 08:33:58 GMT",
       "description": "Comments"
     },
     {
-      "title": "Latest Strikes Comeback - #43 to #50 - October to December",
-      "link": "https://stacker.news/items/1632522",
-      "pubDate": "Thu, 17 Dec 2026 18:45:50 GMT",
+      "title": "Silent Upgrade • Haleen",
+      "link": "https://wavlake.com/track/1ae2deef-4ae1-4910-b587-1c895061aa7c",
+      "pubDate": "Thu, 17 Sep 2026 08:12:57 GMT",
       "description": "Comments"
     },
     {
-      "title": "Cash App Operator Block Charged With Violating The Bank Secrecy Act",
-      "link": "https://www.justice.gov/usao-sdny/pr/cash-app-operator-block-charged-violating-bank-secrecy-act",
-      "pubDate": "Thu, 17 Dec 2026 22:46:48 GMT",
+      "title": "🏈 Sunday Leaders Bounty • 2,100 sats",
+      "link": "https://stacker.news/items/1632866",
+      "pubDate": "Fri, 18 Dec 2026 10:58:42 GMT",
       "description": "Comments"
     },
     {
-      "title": "TNF- 49ers vs Chargers Discussion Thread",
-      "link": "https://stacker.news/items/1632694",
-      "pubDate": "Fri, 18 Dec 2026 01:09:05 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Made in Russia, used by the KGB: how Mobile Criminalist copies phones",
-      "link": "https://resident.ngo/lab/writeups/made-in-russia-used-by-the-kgb-how-mobile-criminalist-copies-phones-during-interrogations-in-belarus/",
-      "pubDate": "Fri, 18 Dec 2026 00:57:21 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Is the problem with slop that it makes some kinds of art too easy?",
-      "link": "https://stacker.news/items/1632202",
-      "pubDate": "Thu, 17 Dec 2026 03:49:05 GMT",
+      "title": "The SN Daily Putt #220: Play, Putt, Score, ZAP!⚡️⛳️",
+      "link": "https://stacker.news/items/1632844",
+      "pubDate": "Fri, 18 Dec 2026 10:17:46 GMT",
       "description": "Comments"
     }
   ]
