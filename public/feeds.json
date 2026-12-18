@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:51:04.187Z",
+  "generatedAt": "2026-12-18T22:01:56.750Z",
   "jobs": {
     "stackerNews": [
       {
@@ -233,21 +233,21 @@
   ],
   "news": [
     {
-      "title": "Episode 307: Psionic Code",
-      "link": "https://stacker.news/items/1632796",
-      "pubDate": "Fri, 18 Dec 2026 06:14:16 GMT",
+      "title": "[**In-Depth Econ** #2]: Exorbitant Privilege Means Selling Liquidity",
+      "link": "https://www.economicforces.xyz/p/price-theory-and-exorbitant-privilege",
+      "pubDate": "Fri, 18 Dec 2026 18:22:56 GMT",
       "description": "Comments"
     },
     {
-      "title": "Rough consensus is easy to attack.",
-      "link": "https://stacker.news/items/1632734",
-      "pubDate": "Fri, 18 Dec 2026 02:22:51 GMT",
+      "title": "Don&apos;t trust the claims &quot;cryptography is broken&quot; - Keep secp256k1",
+      "link": "https://stacker.news/items/1633028",
+      "pubDate": "Fri, 18 Dec 2026 15:42:47 GMT",
       "description": "Comments"
     },
     {
-      "title": "SN release: refine sidebar, new font, better grays, dropdowns, drawers on mobile",
-      "link": "https://stacker.news/items/1632690",
-      "pubDate": "Fri, 18 Dec 2026 00:40:42 GMT",
+      "title": "Phoenix 2.9.0 released",
+      "link": "https://github.com/ACINQ/phoenix/releases/tag/android-v2.9.0",
+      "pubDate": "Fri, 18 Dec 2026 13:18:52 GMT",
       "description": "Comments"
     },
     {
@@ -257,39 +257,39 @@
       "description": "Comments"
     },
     {
-      "title": "Capitalism Book Club #9: CHAPTER 6, a Very Imperfect Perfect Storm",
-      "link": "https://stacker.news/items/1632633",
-      "pubDate": "Thu, 17 Dec 2026 22:04:55 GMT",
+      "title": "Shielded CSV: Reckless Mainnet Launch - { ideal }",
+      "link": "https://ideal.group/shielded-csv",
+      "pubDate": "Fri, 18 Dec 2026 17:19:19 GMT",
       "description": "Comments"
     },
     {
-      "title": "Biggest Channel Opened Today (4.5 BTC) + New Node Spotlight (033ebb937c60f860c…)",
-      "link": "https://stacker.news/items/1632381",
-      "pubDate": "Thu, 17 Dec 2026 14:41:47 GMT",
+      "title": "Rough consensus is easy to attack.",
+      "link": "https://stacker.news/items/1632734",
+      "pubDate": "Fri, 18 Dec 2026 02:22:51 GMT",
       "description": "Comments"
     },
     {
-      "title": "Daily Discussion Thread ~Music Saloon!",
-      "link": "https://stacker.news/items/1632824",
-      "pubDate": "Fri, 18 Dec 2026 08:33:58 GMT",
+      "title": "Bitcoin Optech Newsletter #436: 2026 Year-in-Review Special",
+      "link": "https://bitcoinops.org/en/newsletters/2026/12/18/",
+      "pubDate": "Fri, 18 Dec 2026 12:12:05 GMT",
       "description": "Comments"
     },
     {
-      "title": "Silent Upgrade • Haleen",
-      "link": "https://wavlake.com/track/1ae2deef-4ae1-4910-b587-1c895061aa7c",
-      "pubDate": "Thu, 17 Sep 2026 08:12:57 GMT",
+      "title": "What Led to 9/11? A 3,000-Page C.I.A. Novel Makes a Case.",
+      "link": "https://archive.is/UutlI",
+      "pubDate": "Fri, 18 Dec 2026 15:17:24 GMT",
       "description": "Comments"
     },
     {
-      "title": "🏈 Sunday Leaders Bounty • 2,100 sats",
-      "link": "https://stacker.news/items/1632866",
-      "pubDate": "Fri, 18 Dec 2026 10:58:42 GMT",
+      "title": "To AI or Not to AI, That is the Literary Question (The Atlantic, Gilad Edelman)",
+      "link": "https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/",
+      "pubDate": "Fri, 18 Dec 2026 17:19:32 GMT",
       "description": "Comments"
     },
     {
-      "title": "The SN Daily Putt #220: Play, Putt, Score, ZAP!⚡️⛳️",
-      "link": "https://stacker.news/items/1632844",
-      "pubDate": "Fri, 18 Dec 2026 10:17:46 GMT",
+      "title": "Chess Was the First to AI-ify. It&apos;s Not a Good Model (X, Patrick Collison)",
+      "link": "https://x.com/patrickc/status/2133992942901813277",
+      "pubDate": "Fri, 18 Dec 2026 21:11:39 GMT",
       "description": "Comments"
     }
   ]
