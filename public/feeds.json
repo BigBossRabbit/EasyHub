@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:17:13.732Z",
+  "generatedAt": "2026-12-19T12:15:19.147Z",
   "jobs": {
     "stackerNews": [
       {
@@ -233,6 +233,18 @@
   ],
   "news": [
     {
+      "title": "loop: an agentic offensive framework running on kubernetes",
+      "link": "https://github.com/r3drun3/loop",
+      "pubDate": "Sat, 19 Dec 2026 10:23:41 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "link": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/8",
+      "pubDate": "Fri, 18 Dec 2026 00:06:34 GMT",
+      "description": "Comments"
+    },
+    {
       "title": "[**In-Depth Econ** #2]: Exorbitant Privilege Means Selling Liquidity",
       "link": "https://www.economicforces.xyz/p/price-theory-and-exorbitant-privilege",
       "pubDate": "Fri, 18 Dec 2026 18:22:56 GMT",
@@ -257,9 +269,9 @@
       "description": "Comments"
     },
     {
-      "title": "Waystone: Bitcoin cryptography upgrade proposal",
-      "link": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/8",
-      "pubDate": "Fri, 18 Dec 2026 00:06:34 GMT",
+      "title": "The SN Daily Putt #221: Play, Putt, Score, ZAP!⚡️⛳️",
+      "link": "https://stacker.news/items/1633416",
+      "pubDate": "Sat, 19 Dec 2026 12:02:20 GMT",
       "description": "Comments"
     },
     {
@@ -269,27 +281,15 @@
       "description": "Comments"
     },
     {
-      "title": "Rough consensus is easy to attack.",
-      "link": "https://stacker.news/items/1632734",
-      "pubDate": "Fri, 18 Dec 2026 02:22:51 GMT",
-      "description": "Comments"
-    },
-    {
       "title": "Shielded CSV: Reckless Mainnet Launch - { ideal }",
       "link": "https://ideal.group/shielded-csv",
       "pubDate": "Fri, 18 Dec 2026 17:19:19 GMT",
       "description": "Comments"
     },
     {
-      "title": "60-day USA Warning, &apos;We&apos;re living on borrowed time&apos; | SNL #255",
-      "link": "https://stacker.news/items/1633224",
-      "pubDate": "Fri, 18 Dec 2026 21:52:05 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Stacker Sports Prepod notes: Episode 114",
-      "link": "https://stacker.news/items/1633296",
-      "pubDate": "Sat, 19 Dec 2026 02:08:10 GMT",
+      "title": "Rough consensus is easy to attack.",
+      "link": "https://stacker.news/items/1632734",
+      "pubDate": "Fri, 18 Dec 2026 02:22:51 GMT",
       "description": "Comments"
     }
   ]
