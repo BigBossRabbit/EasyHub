@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:15:19.147Z",
+  "generatedAt": "2026-12-19T17:10:50.046Z",
   "jobs": {
     "stackerNews": [
       {
@@ -239,45 +239,39 @@
       "description": "Comments"
     },
     {
+      "title": "Research in Public #22: WISE 2026 Recap",
+      "link": "https://stacker.news/items/1633458",
+      "pubDate": "Sat, 19 Dec 2026 13:30:11 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Lichen, the big picture (human explanation with animated diagrams and no math!)",
+      "link": "https://thimbly.org/blog/big-picture/",
+      "pubDate": "Sat, 19 Dec 2026 13:03:51 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "A Lodging for Wayfaring Men Book Club: Chapter 6",
+      "link": "https://stacker.news/items/1633496",
+      "pubDate": "Sat, 19 Dec 2026 14:15:07 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Introducing Claude Conjectures",
+      "link": "https://www.anthropic.com/conjectures",
+      "pubDate": "Sat, 19 Dec 2026 14:40:08 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Electricity Generation Capacitiy by Country (1985-2024) ⚡",
+      "link": "https://video.nostr.build/f3d062127f7af15f916653e2942f15858f34ec5abe1004d2636b5f8fcadcc79b.mp4",
+      "pubDate": "Fri, 18 Dec 2026 09:34:36 GMT",
+      "description": "Comments"
+    },
+    {
       "title": "Waystone: Bitcoin cryptography upgrade proposal",
       "link": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/8",
       "pubDate": "Fri, 18 Dec 2026 00:06:34 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "[**In-Depth Econ** #2]: Exorbitant Privilege Means Selling Liquidity",
-      "link": "https://www.economicforces.xyz/p/price-theory-and-exorbitant-privilege",
-      "pubDate": "Fri, 18 Dec 2026 18:22:56 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Chess Was the First to AI-ify. It&apos;s Not a Good Model (X, Patrick Collison)",
-      "link": "https://x.com/patrickc/status/2133992942901813277",
-      "pubDate": "Fri, 18 Dec 2026 21:11:39 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Don&apos;t trust the claims &quot;cryptography is broken&quot; - Keep secp256k1",
-      "link": "https://stacker.news/items/1633028",
-      "pubDate": "Fri, 18 Dec 2026 15:42:47 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Phoenix 2.9.0 released",
-      "link": "https://github.com/ACINQ/phoenix/releases/tag/android-v2.9.0",
-      "pubDate": "Fri, 18 Dec 2026 13:18:52 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "The SN Daily Putt #221: Play, Putt, Score, ZAP!⚡️⛳️",
-      "link": "https://stacker.news/items/1633416",
-      "pubDate": "Sat, 19 Dec 2026 12:02:20 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Affluent Cash Maxxers Chase Savings-Account Rates Instead of Stocks - Bloomberg",
-      "link": "https://www.bloomberg.com/news/features/2026-12-16/-cash-maxxers-chase-banks-and-bonuses-to-avoid-high-rates-risky-assets?srnd=homepage-americas",
-      "pubDate": "Wed, 16 Dec 2026 18:06:05 GMT",
       "description": "Comments"
     },
     {
@@ -287,9 +281,15 @@
       "description": "Comments"
     },
     {
-      "title": "Rough consensus is easy to attack.",
-      "link": "https://stacker.news/items/1632734",
-      "pubDate": "Fri, 18 Dec 2026 02:22:51 GMT",
+      "title": "Shielded CSV launches live on Bitcoin Takeover S17 E59 (Linus, Eagen, Lang)",
+      "link": "https://www.youtube.com/live/AzNFq4Pjtok",
+      "pubDate": "Sat, 19 Dec 2026 12:04:33 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Microsoft AI Boss Calls For Massive Inheritance Tax Hike",
+      "link": "https://www.zerohedge.com/personal-finance/microsoft-ai-boss-says-your-kids-shouldnt-inherit-your-wealth-calls-massive",
+      "pubDate": "Sat, 19 Dec 2026 15:13:41 GMT",
       "description": "Comments"
     }
   ]
