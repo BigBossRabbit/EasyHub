@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:23:26.714Z",
+  "generatedAt": "2026-12-20T21:39:08.662Z",
   "jobs": {
     "stackerNews": [
       {
@@ -233,63 +233,63 @@
   ],
   "news": [
     {
+      "title": "U.S. Intelligence Points at Russian Spies for Deadly Serbian Factory Explosions",
+      "link": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html?unlocked_article_code=1.ZFE.xsjl.K-7rou_ZTLc0&amp;smid=url-share",
+      "pubDate": "Sat, 19 Dec 2026 19:48:36 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "AI Is Both Smart and Stupid, &amp; It Won&apos;t Fix/Build What Matters (NYT, Ezra Klein)",
+      "link": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
+      "pubDate": "Sun, 20 Dec 2026 17:54:22 GMT",
+      "description": "Comments"
+    },
+    {
       "title": "Endogenizing Reward Category Weights",
       "link": "https://stacker.news/items/1633716",
       "pubDate": "Sat, 19 Dec 2026 23:59:49 GMT",
       "description": "Comments"
     },
     {
-      "title": "Muse Glimmer 1.5 now available in Psionic Code v0.4",
-      "link": "https://stacker.news/items/1633851",
-      "pubDate": "Sun, 20 Dec 2026 08:11:24 GMT",
+      "title": "Iris Games — Ask your coding agent to make a multiplayer game",
+      "link": "http://games.iris.to",
+      "pubDate": "Sun, 20 Dec 2026 18:56:40 GMT",
       "description": "Comments"
     },
     {
-      "title": "Stonehedge: secp256k1 on Waystone with spend-time-optional Tripwire",
-      "link": "https://delvingbitcoin.org/t/stonehedge-secp256k1-on-waystone-with-spend-time-optional-tripwire/3838",
-      "pubDate": "Sun, 20 Dec 2026 02:31:52 GMT",
+      "title": "Compiler Explorer was compromised through the Dirty Wrap Linux kernel bug",
+      "link": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
+      "pubDate": "Sun, 20 Dec 2026 16:13:08 GMT",
       "description": "Comments"
     },
     {
-      "title": "Waystone: Bitcoin cryptography upgrade proposal",
-      "link": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/8",
-      "pubDate": "Fri, 18 Dec 2026 00:06:34 GMT",
+      "title": "Bitcoin cryptography update wiki - NicolasDorier",
+      "link": "https://github.com/NicolasDorier/bitcoin-ecc",
+      "pubDate": "Sun, 20 Dec 2026 14:16:02 GMT",
       "description": "Comments"
     },
     {
-      "title": "Research in Public #22: WISE 2026 Recap",
-      "link": "https://stacker.news/items/1633458",
-      "pubDate": "Sat, 19 Dec 2026 13:30:11 GMT",
+      "title": "Nvidia Eroding Our Faith in Capitalism (NYT, Suzanne Nossel)",
+      "link": "https://www.nytimes.com/2026/12/18/opinion/nvidia-capitalism-corporation-scandal.html",
+      "pubDate": "Sun, 20 Dec 2026 17:30:19 GMT",
       "description": "Comments"
     },
     {
-      "title": "loop: an agentic offensive framework running on kubernetes",
-      "link": "https://github.com/r3drun3/loop",
-      "pubDate": "Sat, 19 Dec 2026 10:23:41 GMT",
+      "title": "Sunday NFL Discussion Thread",
+      "link": "https://stacker.news/items/1634028",
+      "pubDate": "Sun, 20 Dec 2026 18:06:49 GMT",
       "description": "Comments"
     },
     {
-      "title": "[GIVEAWAY]Fountain of Youth is getting a huge refill on Christmas eve",
-      "link": "https://getfountainofyouth.net",
-      "pubDate": "Sat, 19 Dec 2026 23:43:28 GMT",
+      "title": "Rebuilding Baltimore’s Francis Scott Key Bridge Thread",
+      "link": "https://stacker.news/items/751176",
+      "pubDate": "Sat, 02 Nov 2024 17:40:04 GMT",
       "description": "Comments"
     },
     {
-      "title": "X Spaces - Big Bitcoin Curves Discussion By Bitcoin Devs - Waystone vs Hashstone",
-      "link": "https://x.com/i/spaces/1OdNAdpYaRBYqy",
-      "pubDate": "Sun, 20 Dec 2026 03:02:20 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Bills poach the Bears 34-28: My Three Takeaways",
-      "link": "https://stacker.news/items/1633821",
-      "pubDate": "Sun, 20 Dec 2026 05:12:25 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Hashstone: just put the opcodes in the bag",
-      "link": "https://hashstone.org/",
-      "pubDate": "Sun, 20 Dec 2026 00:07:49 GMT",
+      "title": "Linux gamers are skipping Ubuntu and Mint for Arch-based and immutable distros",
+      "link": "https://www.xda-developers.com/linux-gamers-skipping-ubuntu-mint/",
+      "pubDate": "Sun, 20 Dec 2026 21:37:19 GMT",
       "description": "Comments"
     }
   ]
