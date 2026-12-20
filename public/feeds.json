@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T21:22:29.289Z",
+  "generatedAt": "2026-12-20T05:06:22.188Z",
   "jobs": {
     "stackerNews": [
       {
@@ -233,33 +233,15 @@
   ],
   "news": [
     {
-      "title": "loop: an agentic offensive framework running on kubernetes",
-      "link": "https://github.com/r3drun3/loop",
-      "pubDate": "Sat, 19 Dec 2026 10:23:41 GMT",
+      "title": "Endogenizing Reward Category Weights",
+      "link": "https://stacker.news/items/1633716",
+      "pubDate": "Sat, 19 Dec 2026 23:59:49 GMT",
       "description": "Comments"
     },
     {
-      "title": "Research in Public #22: WISE 2026 Recap",
-      "link": "https://stacker.news/items/1633458",
-      "pubDate": "Sat, 19 Dec 2026 13:30:11 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Lichen, the big picture (human explanation with animated diagrams and no math!)",
-      "link": "https://thimbly.org/blog/big-picture/",
-      "pubDate": "Sat, 19 Dec 2026 13:03:51 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "A Lodging for Wayfaring Men Book Club: Chapter 6",
-      "link": "https://stacker.news/items/1633496",
-      "pubDate": "Sat, 19 Dec 2026 14:15:07 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Introducing Claude Conjectures",
-      "link": "https://www.anthropic.com/conjectures",
-      "pubDate": "Sat, 19 Dec 2026 14:40:08 GMT",
+      "title": "Stonehedge: secp256k1 on Waystone with spend-time-optional Tripwire",
+      "link": "https://delvingbitcoin.org/t/stonehedge-secp256k1-on-waystone-with-spend-time-optional-tripwire/3838",
+      "pubDate": "Sun, 20 Dec 2026 02:31:52 GMT",
       "description": "Comments"
     },
     {
@@ -269,27 +251,45 @@
       "description": "Comments"
     },
     {
-      "title": "Electricity Generation Capacitiy by Country (1985-2024) ⚡",
-      "link": "https://video.nostr.build/f3d062127f7af15f916653e2942f15858f34ec5abe1004d2636b5f8fcadcc79b.mp4",
-      "pubDate": "Fri, 18 Dec 2026 09:34:36 GMT",
+      "title": "Research in Public #22: WISE 2026 Recap",
+      "link": "https://stacker.news/items/1633458",
+      "pubDate": "Sat, 19 Dec 2026 13:30:11 GMT",
       "description": "Comments"
     },
     {
-      "title": "My NBA 2K25 Team",
-      "link": "https://stacker.news/items/1633614",
-      "pubDate": "Sat, 19 Dec 2026 19:11:21 GMT",
+      "title": "loop: an agentic offensive framework running on kubernetes",
+      "link": "https://github.com/r3drun3/loop",
+      "pubDate": "Sat, 19 Dec 2026 10:23:41 GMT",
       "description": "Comments"
     },
     {
-      "title": "Shielded CSV launches live on Bitcoin Takeover S17 E59 (Linus, Eagen, Lang)",
-      "link": "https://www.youtube.com/live/AzNFq4Pjtok",
-      "pubDate": "Sat, 19 Dec 2026 12:04:33 GMT",
+      "title": "[GIVEAWAY]Fountain of Youth is getting a huge refill on Christmas eve",
+      "link": "https://getfountainofyouth.net",
+      "pubDate": "Sat, 19 Dec 2026 23:43:28 GMT",
       "description": "Comments"
     },
     {
-      "title": "Microsoft AI Boss Calls For Massive Inheritance Tax Hike",
-      "link": "https://www.zerohedge.com/personal-finance/microsoft-ai-boss-says-your-kids-shouldnt-inherit-your-wealth-calls-massive",
-      "pubDate": "Sat, 19 Dec 2026 15:13:41 GMT",
+      "title": "X Spaces - Big Bitcoin Curves Discussion By Bitcoin Devs - Waystone vs Hashstone",
+      "link": "https://x.com/i/spaces/1OdNAdpYaRBYqy",
+      "pubDate": "Sun, 20 Dec 2026 03:02:20 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Hashstone: just put the opcodes in the bag",
+      "link": "https://hashstone.org/",
+      "pubDate": "Sun, 20 Dec 2026 00:07:49 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Eric Voskuil &amp; Max Hillebrand: 10h 41m on Libbitcoin v4 RC1 &amp; Core lock-in",
+      "link": "https://bitcoin-takeover.com/episodes/s17-e58-eric-voskuil-max-hillebrand-libbitcoin/",
+      "pubDate": "Fri, 18 Dec 2026 12:54:06 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Lichen, the big picture (human explanation with animated diagrams and no math!)",
+      "link": "https://thimbly.org/blog/big-picture/",
+      "pubDate": "Sat, 19 Dec 2026 13:03:51 GMT",
       "description": "Comments"
     }
   ]
