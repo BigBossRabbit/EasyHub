@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:44:32.749Z",
+  "generatedAt": "2026-12-21T15:29:24.391Z",
   "jobs": {
     "stackerNews": [
       {
@@ -233,9 +233,33 @@
   ],
   "news": [
     {
-      "title": "U.S. Intelligence Points at Russian Spies for Deadly Serbian Factory Explosions",
-      "link": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html?unlocked_article_code=1.ZFE.xsjl.K-7rou_ZTLc0&amp;smid=url-share",
-      "pubDate": "Sat, 19 Dec 2026 19:48:36 GMT",
+      "title": "The Economics of Manchester United&apos;s Decline (FT, Tej Parikh)",
+      "link": "https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7",
+      "pubDate": "Mon, 21 Dec 2026 13:04:36 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Good analysis of the evolving ECC threat reports",
+      "link": "https://labs.cloudsecurityalliance.org/research/csa-research-note-ai-authored-ecc-cryptanalysis-trust-shock/",
+      "pubDate": "Mon, 21 Dec 2026 11:47:57 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "State of the Swarm: 100,000 PRs in One Week - Rob Hamilton",
+      "link": "https://x.com/Rob1Ham/status/2134394375325294798",
+      "pubDate": "Mon, 21 Dec 2026 14:48:27 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Where People Spend the Most Time in Nature",
+      "link": "https://stacker.news/items/1634400",
+      "pubDate": "Mon, 21 Dec 2026 13:01:46 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Show Your Build Weekly #15: Post Your Proof-of-Work 🔨 ⚡️",
+      "link": "https://stacker.news/items/1634436",
+      "pubDate": "Mon, 21 Dec 2026 13:57:36 GMT",
       "description": "Comments"
     },
     {
@@ -245,51 +269,27 @@
       "description": "Comments"
     },
     {
-      "title": "What happens when you do a kernel release during the weekend?",
-      "link": "https://stacker.news/items/1634162",
-      "pubDate": "Sun, 20 Dec 2026 22:41:19 GMT",
+      "title": "Strategy Acquires 1,500 BTC and Repurchases $328 Million of STRC",
+      "link": "https://www.strategy.com/press/strategy-acquires-1500-btc-and-repurchases-328-million-of-strc_12-21-2026",
+      "pubDate": "Mon, 21 Dec 2026 13:29:19 GMT",
       "description": "Comments"
     },
     {
-      "title": "Avengers: Doomsday - Review",
-      "link": "https://stacker.news/items/1632801",
-      "pubDate": "Fri, 18 Dec 2026 07:28:06 GMT",
+      "title": "U.S. Intelligence Points at Russian Spies for Deadly Serbian Factory Explosions",
+      "link": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html?unlocked_article_code=1.ZFE.xsjl.K-7rou_ZTLc0&amp;smid=url-share",
+      "pubDate": "Sat, 19 Dec 2026 19:48:36 GMT",
       "description": "Comments"
     },
     {
-      "title": "AI Is Both Smart and Stupid, &amp; It Won&apos;t Fix/Build What Matters (NYT, Ezra Klein)",
-      "link": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
-      "pubDate": "Sun, 20 Dec 2026 17:54:22 GMT",
+      "title": "‘Really, Don’t Get Me Anything’: Christmas with an Abundance Economist",
+      "link": "https://thedailyeconomy.org/article/really-dont-get-me-anything-christmas-with-an-abundance-economist/",
+      "pubDate": "Mon, 21 Dec 2026 13:17:59 GMT",
       "description": "Comments"
     },
     {
-      "title": "The Jets cause me pain even when they win",
-      "link": "https://stacker.news/items/1634160",
-      "pubDate": "Sun, 20 Dec 2026 22:39:07 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Sunday NFL Discussion Thread",
-      "link": "https://stacker.news/items/1634028",
-      "pubDate": "Sun, 20 Dec 2026 18:06:49 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Sunday Survey: When will we see cryptographically relevant quantum computers?",
-      "link": "https://stacker.news/items/1634209",
-      "pubDate": "Mon, 21 Dec 2026 00:22:16 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "America&apos;s factory jobs (1969-2022)",
-      "link": "https://video.nostr.build/1e83d149b9b5650605532699e8d488ae40ad3658e2c6e27ba2ddd96bd136216e.mp4",
-      "pubDate": "Sun, 20 Dec 2026 20:48:42 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Endogenizing Reward Category Weights",
-      "link": "https://stacker.news/items/1633716",
-      "pubDate": "Sat, 19 Dec 2026 23:59:49 GMT",
+      "title": "Magnus Crushing Nodirbek in the SCC Quarterfinals",
+      "link": "https://stacker.news/items/1634203",
+      "pubDate": "Mon, 21 Dec 2026 00:11:25 GMT",
       "description": "Comments"
     }
   ]
