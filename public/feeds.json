@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:39:08.662Z",
+  "generatedAt": "2026-12-21T05:44:32.749Z",
   "jobs": {
     "stackerNews": [
       {
@@ -239,39 +239,33 @@
       "description": "Comments"
     },
     {
+      "title": "Paolo 6 months in our family",
+      "link": "https://stacker.news/items/1634143",
+      "pubDate": "Sun, 20 Dec 2026 21:22:53 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "What happens when you do a kernel release during the weekend?",
+      "link": "https://stacker.news/items/1634162",
+      "pubDate": "Sun, 20 Dec 2026 22:41:19 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Avengers: Doomsday - Review",
+      "link": "https://stacker.news/items/1632801",
+      "pubDate": "Fri, 18 Dec 2026 07:28:06 GMT",
+      "description": "Comments"
+    },
+    {
       "title": "AI Is Both Smart and Stupid, &amp; It Won&apos;t Fix/Build What Matters (NYT, Ezra Klein)",
       "link": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
       "pubDate": "Sun, 20 Dec 2026 17:54:22 GMT",
       "description": "Comments"
     },
     {
-      "title": "Endogenizing Reward Category Weights",
-      "link": "https://stacker.news/items/1633716",
-      "pubDate": "Sat, 19 Dec 2026 23:59:49 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Iris Games — Ask your coding agent to make a multiplayer game",
-      "link": "http://games.iris.to",
-      "pubDate": "Sun, 20 Dec 2026 18:56:40 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Compiler Explorer was compromised through the Dirty Wrap Linux kernel bug",
-      "link": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
-      "pubDate": "Sun, 20 Dec 2026 16:13:08 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Bitcoin cryptography update wiki - NicolasDorier",
-      "link": "https://github.com/NicolasDorier/bitcoin-ecc",
-      "pubDate": "Sun, 20 Dec 2026 14:16:02 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Nvidia Eroding Our Faith in Capitalism (NYT, Suzanne Nossel)",
-      "link": "https://www.nytimes.com/2026/12/18/opinion/nvidia-capitalism-corporation-scandal.html",
-      "pubDate": "Sun, 20 Dec 2026 17:30:19 GMT",
+      "title": "The Jets cause me pain even when they win",
+      "link": "https://stacker.news/items/1634160",
+      "pubDate": "Sun, 20 Dec 2026 22:39:07 GMT",
       "description": "Comments"
     },
     {
@@ -281,15 +275,21 @@
       "description": "Comments"
     },
     {
-      "title": "Rebuilding Baltimore’s Francis Scott Key Bridge Thread",
-      "link": "https://stacker.news/items/751176",
-      "pubDate": "Sat, 02 Nov 2024 17:40:04 GMT",
+      "title": "Sunday Survey: When will we see cryptographically relevant quantum computers?",
+      "link": "https://stacker.news/items/1634209",
+      "pubDate": "Mon, 21 Dec 2026 00:22:16 GMT",
       "description": "Comments"
     },
     {
-      "title": "Linux gamers are skipping Ubuntu and Mint for Arch-based and immutable distros",
-      "link": "https://www.xda-developers.com/linux-gamers-skipping-ubuntu-mint/",
-      "pubDate": "Sun, 20 Dec 2026 21:37:19 GMT",
+      "title": "America&apos;s factory jobs (1969-2022)",
+      "link": "https://video.nostr.build/1e83d149b9b5650605532699e8d488ae40ad3658e2c6e27ba2ddd96bd136216e.mp4",
+      "pubDate": "Sun, 20 Dec 2026 20:48:42 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Endogenizing Reward Category Weights",
+      "link": "https://stacker.news/items/1633716",
+      "pubDate": "Sat, 19 Dec 2026 23:59:49 GMT",
       "description": "Comments"
     }
   ]
