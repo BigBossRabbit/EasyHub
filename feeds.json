@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:10:23.439Z",
+  "generatedAt": "2026-12-23T06:04:57.217Z",
   "jobs": {
     "stackerNews": [
       {
@@ -233,9 +233,9 @@
   ],
   "news": [
     {
-      "title": "Hashstone in pictures",
-      "link": "https://thimbly.org/blog/hashstone/",
-      "pubDate": "Tue, 22 Dec 2026 12:13:37 GMT",
+      "title": "The Genius of Humanity (FT, Editorial Board)",
+      "link": "https://www.ft.com/content/8c1acb10-939b-471f-b482-449c331efdc6",
+      "pubDate": "Tue, 22 Dec 2026 22:12:48 GMT",
       "description": "Comments"
     },
     {
@@ -245,9 +245,33 @@
       "description": "Comments"
     },
     {
-      "title": "000011-bitcoin-upgrade/README.md at main · anthropics/crypto-notes",
-      "link": "https://github.com/anthropics/crypto-notes/blob/main/notes/000011-bitcoin-upgrade/README.md",
-      "pubDate": "Tue, 22 Dec 2026 20:28:58 GMT",
+      "title": "Hashstone in pictures",
+      "link": "https://thimbly.org/blog/hashstone/",
+      "pubDate": "Tue, 22 Dec 2026 12:13:37 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "College Football Playoff Points Challenge- First Round recap",
+      "link": "https://stacker.news/items/1635369",
+      "pubDate": "Wed, 23 Dec 2026 03:07:24 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Episode 312: Earn Mode (sell your coding traces for bitcoin)",
+      "link": "https://stacker.news/items/1635374",
+      "pubDate": "Wed, 23 Dec 2026 03:38:00 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Lyn Alden &amp; Nic Carter Debate the Future of Satoshi’s Coins",
+      "link": "https://youtu.be/Ln1nrQJQg_Y",
+      "pubDate": "Tue, 22 Dec 2026 23:30:26 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Some bank branches running out of cash after Ottawa’s cyberattack warning",
+      "link": "https://globalnews.ca/news/12203704/canada-bank-cash-shortages-emergency-adviceberattack-warning/",
+      "pubDate": "Wed, 23 Dec 2026 02:43:26 GMT",
       "description": "Comments"
     },
     {
@@ -257,39 +281,15 @@
       "description": "Comments"
     },
     {
-      "title": "EPOQUE: Efficient Witness Encryption (Shielded Bitcoin)",
-      "link": "https://www.allocinit.xyz/uploads/epoque.pdf",
-      "pubDate": "Tue, 22 Dec 2026 16:37:53 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Why Americans Are Living Longer (WSJ, Editorial Board)",
-      "link": "https://www.wsj.com/opinion/us-life-expectancy-healthcare-cdc-4443f7bc",
-      "pubDate": "Tue, 22 Dec 2026 16:57:42 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "The Genius of Humanity (FT, Editorial Board)",
-      "link": "https://www.ft.com/content/8c1acb10-939b-471f-b482-449c331efdc6",
-      "pubDate": "Tue, 22 Dec 2026 22:12:48 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Toward a Capitalist Redistribution: SpaceX Shares (WSJ, Gottfried &amp; LeVine)",
-      "link": "https://www.wsj.com/politics/policy/spacex-stock-trump-accounts-4f020580",
-      "pubDate": "Tue, 22 Dec 2026 14:17:06 GMT",
+      "title": "000011-bitcoin-upgrade/README.md at main · anthropics/crypto-notes",
+      "link": "https://github.com/anthropics/crypto-notes/blob/main/notes/000011-bitcoin-upgrade/README.md",
+      "pubDate": "Tue, 22 Dec 2026 20:28:58 GMT",
       "description": "Comments"
     },
     {
       "title": "2026 Year-in-Review Special Recap - Bitcoin Optech Newsletter #436 Recap Podcast",
       "link": "https://bitcoinops.org/en/podcast/2026/12/22/",
       "pubDate": "Tue, 22 Dec 2026 21:23:14 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "“Accumulate, Accumulate” Is Not What Happened in History (Substack, McCloskey)",
-      "link": "https://read.deirdremccloskey.com/p/accumulate-accumulate-is-not-what",
-      "pubDate": "Tue, 22 Dec 2026 21:53:07 GMT",
       "description": "Comments"
     }
   ]
