@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:06:47.478Z",
+  "generatedAt": "2026-12-25T13:52:49.721Z",
   "jobs": {
     "stackerNews": [
       {
@@ -233,27 +233,21 @@
   ],
   "news": [
     {
+      "title": "Avengers: Doomsday - Review",
+      "link": "https://stacker.news/items/1632801",
+      "pubDate": "Fri, 18 Dec 2026 07:28:06 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "The life of Jesus Christ told as if it were a government cover up.",
+      "link": "https://stacker.news/items/1636659",
+      "pubDate": "Fri, 25 Dec 2026 13:51:26 GMT",
+      "description": "Comments"
+    },
+    {
       "title": "Christmas greeting card v4 [100x gift inside]",
       "link": "https://stacker.news/items/1636074",
       "pubDate": "Thu, 24 Dec 2026 13:23:30 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "SHRINCS Explained · Post-quantum signatures for Bitcoin",
-      "link": "https://shrincs.bitcoindevs.xyz/",
-      "pubDate": "Thu, 24 Dec 2026 22:00:09 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Water Independence Gets Pricier for Bondurant and Altoona, IA",
-      "link": "https://www.axios.com/local/des-moines/2026/12/14/bondurant-altoona-water-independence-costs",
-      "pubDate": "Fri, 25 Dec 2026 01:32:45 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Merry Christmas Eve, Stackers!",
-      "link": "https://stacker.news/items/1636458",
-      "pubDate": "Fri, 25 Dec 2026 01:05:53 GMT",
       "description": "Comments"
     },
     {
@@ -263,33 +257,39 @@
       "description": "Comments"
     },
     {
-      "title": "Latest Strikes #51 - December 14th- 20th 2026",
-      "link": "https://stacker.news/items/1636147",
-      "pubDate": "Thu, 24 Dec 2026 15:14:41 GMT",
+      "title": "SHRINCS Explained · Post-quantum signatures for Bitcoin",
+      "link": "https://shrincs.bitcoindevs.xyz/",
+      "pubDate": "Thu, 24 Dec 2026 22:00:09 GMT",
       "description": "Comments"
     },
     {
-      "title": "I Can&apos;t Believe We&apos;re Installing THIS Bitcoin Miner. Superheat H1C",
-      "link": "https://youtu.be/A7WzbzMxtc8",
-      "pubDate": "Thu, 24 Dec 2026 19:05:52 GMT",
+      "title": "Writing To MiniDiscs From Your Browser In 2026",
+      "link": "https://hackaday.com/2026/12/22/writing-to-minidiscs-from-your-browser-in-2026/",
+      "pubDate": "Wed, 23 Dec 2026 11:42:53 GMT",
       "description": "Comments"
     },
     {
-      "title": "The SN Daily Putt #226: Play, Putt, Score, ZAP!⚡️⛳️",
-      "link": "https://stacker.news/items/1636019",
-      "pubDate": "Thu, 24 Dec 2026 10:46:24 GMT",
+      "title": "The SN Daily Putt #227: Play, Putt, Score, ZAP!⚡️⛳️",
+      "link": "https://stacker.news/items/1636634",
+      "pubDate": "Fri, 25 Dec 2026 12:26:30 GMT",
       "description": "Comments"
     },
     {
-      "title": "TNF- Texans vs Eagles Discussion Thread",
-      "link": "https://stacker.news/items/1636465",
-      "pubDate": "Fri, 25 Dec 2026 01:27:12 GMT",
+      "title": "Debian backdoor in upstream anacron since Dec 2025",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "pubDate": "Fri, 25 Dec 2026 04:40:59 GMT",
       "description": "Comments"
     },
     {
-      "title": "Jake Paul suffers second straight KO loss on vicious one-punch finish by Doumbe",
-      "link": "https://www.espn.com/boxing/story/_/id/50875440/jake-paul-knocked-cedric-doumbe-second-straight-ko-loss",
-      "pubDate": "Fri, 25 Dec 2026 01:03:40 GMT",
+      "title": "Water Independence Gets Pricier for Bondurant and Altoona, IA",
+      "link": "https://www.axios.com/local/des-moines/2026/12/14/bondurant-altoona-water-independence-costs",
+      "pubDate": "Fri, 25 Dec 2026 01:32:45 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "2026-27 UCL Pool: Week 6 Recap",
+      "link": "https://stacker.news/items/1628926",
+      "pubDate": "Thu, 10 Dec 2026 16:41:10 GMT",
       "description": "Comments"
     }
   ]
