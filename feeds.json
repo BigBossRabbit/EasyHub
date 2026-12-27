@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:50:04.981Z",
+  "generatedAt": "2026-12-27T13:23:51.817Z",
   "jobs": {
     "stackerNews": [
       {
@@ -233,15 +233,39 @@
   ],
   "news": [
     {
+      "title": "Why sub-dust zaps and fee surges collide in single-asset hot vaults",
+      "link": "https://stacker.news/items/1637341",
+      "pubDate": "Sun, 27 Dec 2026 07:59:02 GMT",
+      "description": "Comments"
+    },
+    {
       "title": "I built a Shamir secret sharing tool 👀",
       "link": "https://stacker.news/items/1637304",
       "pubDate": "Sun, 27 Dec 2026 03:58:59 GMT",
       "description": "Comments"
     },
     {
+      "title": "The SN Daily Putt #229: Play, Putt, Score, ZAP!⚡️⛳️",
+      "link": "https://stacker.news/items/1637355",
+      "pubDate": "Sun, 27 Dec 2026 10:08:13 GMT",
+      "description": "Comments"
+    },
+    {
       "title": "In Terrible Defense of Consumerism (WSJ, Emma Camp)",
       "link": "https://www.wsj.com/opinion/free-expression/in-defense-of-consumerism-c8409586",
       "pubDate": "Sat, 26 Dec 2026 18:46:46 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Roughly Here: Geolocation by Network Latency Alone",
+      "link": "https://roughlyhere.com/",
+      "pubDate": "Sun, 27 Dec 2026 07:17:52 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Family thanks firefighter who rescued 3-year-old hiding under table in her home",
+      "link": "https://www.1011now.com/2026/12/27/family-thanks-firefighter-who-rescued-3-year-old-girl-hiding-under-table-burning-home/",
+      "pubDate": "Sun, 27 Dec 2026 12:16:36 GMT",
       "description": "Comments"
     },
     {
@@ -257,39 +281,15 @@
       "description": "Comments"
     },
     {
-      "title": "The New Harry Potter HBO Adaptation, &quot;A Dispiriting Cash Grab&quot; (FT, Will Lloyd)",
-      "link": "https://www.ft.com/content/8f3b1012-679f-4e1c-950e-725c6183179d",
-      "pubDate": "Sat, 26 Dec 2026 22:34:44 GMT",
+      "title": "This Day on SN: December 27",
+      "link": "https://stacker.news/items/1637367",
+      "pubDate": "Sun, 27 Dec 2026 11:00:04 GMT",
       "description": "Comments"
     },
     {
-      "title": "SN BETS: Sabres vs New Jersey Devils. Seven Straight? Game #38 of 84!",
-      "link": "https://stacker.news/items/1637224",
-      "pubDate": "Sat, 26 Dec 2026 21:12:43 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Who Took Down Anna&apos;s Archive?",
-      "link": "https://www.youtube.com/watch?v=9C9BfaGgDDM",
-      "pubDate": "Sat, 26 Dec 2026 17:30:18 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "What to ask before you give bitcoin tracking software your addresses",
-      "link": "https://stacker.news/items/1637274",
-      "pubDate": "Sun, 27 Dec 2026 01:07:18 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Twixtmas is the Wonderful Lull: DON&apos;T CHECK YOUR PHONE (WSJ, Risbridger)",
-      "link": "https://www.ft.com/content/fb024cb9-e264-4503-aa32-9ee89e0f63e3",
-      "pubDate": "Sat, 26 Dec 2026 19:02:58 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "NFL Saturday- Discussion Thread",
-      "link": "https://stacker.news/items/1637228",
-      "pubDate": "Sat, 26 Dec 2026 21:30:02 GMT",
+      "title": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed",
+      "link": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
+      "pubDate": "Sun, 27 Dec 2026 09:10:46 GMT",
       "description": "Comments"
     }
   ]
