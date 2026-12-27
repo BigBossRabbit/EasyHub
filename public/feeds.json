@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:23:51.817Z",
+  "generatedAt": "2026-12-27T22:20:01.462Z",
   "jobs": {
     "stackerNews": [
       {
@@ -233,9 +233,51 @@
   ],
   "news": [
     {
-      "title": "Why sub-dust zaps and fee surges collide in single-asset hot vaults",
-      "link": "https://stacker.news/items/1637341",
-      "pubDate": "Sun, 27 Dec 2026 07:59:02 GMT",
+      "title": "Capitalism Book Club #12: CHAPTER 9, A Glorious Capitalist Civilization!",
+      "link": "https://stacker.news/items/1637534",
+      "pubDate": "Sun, 27 Dec 2026 18:48:42 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "&quot;Everyone is building something and no one is using anything - Hacker News",
+      "link": "https://news.ycombinator.com/item?id=51061881",
+      "pubDate": "Sun, 27 Dec 2026 14:23:09 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "A walkable Bitcoin mining hall inside a Nostr village, on live block data",
+      "link": "https://stacker.news/items/1637552",
+      "pubDate": "Sun, 27 Dec 2026 19:39:34 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Bitcoin mining difficulty falls 5.94% in second straight cut for miners",
+      "link": "https://primexbt.com/news/bitcoin-mining-difficulty-falls-5-94-in-second-straight-cut-for-miners/",
+      "pubDate": "Sun, 27 Dec 2026 14:59:40 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "If AI Is So Good, Why Is No One Using It? (The Guardian, Eduardo Porter)",
+      "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "pubDate": "Sun, 27 Dec 2026 16:32:04 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "NFL Sunday- Discussion Thread",
+      "link": "https://stacker.news/items/1637520",
+      "pubDate": "Sun, 27 Dec 2026 18:09:01 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "New Predyx Market: First NFL Coach Fired",
+      "link": "https://stacker.news/items/1637502",
+      "pubDate": "Sun, 27 Dec 2026 17:15:46 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Teach the AI Models the Word of God (FT, Joe Miller)",
+      "link": "https://www.ft.com/content/d3135a3f-b574-4f3e-8936-469bf7c6c26a",
+      "pubDate": "Sun, 27 Dec 2026 16:19:46 GMT",
       "description": "Comments"
     },
     {
@@ -245,51 +287,9 @@
       "description": "Comments"
     },
     {
-      "title": "The SN Daily Putt #229: Play, Putt, Score, ZAP!⚡️⛳️",
-      "link": "https://stacker.news/items/1637355",
-      "pubDate": "Sun, 27 Dec 2026 10:08:13 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "In Terrible Defense of Consumerism (WSJ, Emma Camp)",
-      "link": "https://www.wsj.com/opinion/free-expression/in-defense-of-consumerism-c8409586",
-      "pubDate": "Sat, 26 Dec 2026 18:46:46 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Roughly Here: Geolocation by Network Latency Alone",
-      "link": "https://roughlyhere.com/",
-      "pubDate": "Sun, 27 Dec 2026 07:17:52 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Family thanks firefighter who rescued 3-year-old hiding under table in her home",
-      "link": "https://www.1011now.com/2026/12/27/family-thanks-firefighter-who-rescued-3-year-old-girl-hiding-under-table-burning-home/",
-      "pubDate": "Sun, 27 Dec 2026 12:16:36 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Waystone vs Hashstone: Clash of the Soft Forks",
-      "link": "https://wayvhash.benthecarman.dev/",
-      "pubDate": "Fri, 25 Dec 2026 19:25:42 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Proverbs from Venezuelan culture",
-      "link": "https://stacker.news/items/1637270",
-      "pubDate": "Sun, 27 Dec 2026 00:32:30 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "This Day on SN: December 27",
-      "link": "https://stacker.news/items/1637367",
-      "pubDate": "Sun, 27 Dec 2026 11:00:04 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed",
-      "link": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
-      "pubDate": "Sun, 27 Dec 2026 09:10:46 GMT",
+      "title": "Sunday Survey: Do you have money in Coinbase?",
+      "link": "https://stacker.news/items/1637474",
+      "pubDate": "Sun, 27 Dec 2026 16:01:00 GMT",
       "description": "Comments"
     }
   ]
