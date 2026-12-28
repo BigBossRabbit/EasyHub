@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T22:20:01.462Z",
+  "generatedAt": "2026-12-28T06:42:44.269Z",
   "jobs": {
     "stackerNews": [
       {
@@ -245,6 +245,30 @@
       "description": "Comments"
     },
     {
+      "title": "Toward a Capitalist Redistribution: SpaceX Shares (WSJ, Gottfried &amp; LeVine)",
+      "link": "https://www.wsj.com/politics/policy/spacex-stock-trump-accounts-4f020580",
+      "pubDate": "Tue, 22 Dec 2026 14:17:06 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "DCENT_OS 0.11.0 Is Out: 57 Open-Source Images for Antminers",
+      "link": "https://d-central.tech/dcent-os-0-11-0/",
+      "pubDate": "Sun, 27 Dec 2026 22:32:24 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "NFL Sunday- Discussion Thread",
+      "link": "https://stacker.news/items/1637520",
+      "pubDate": "Sun, 27 Dec 2026 18:09:01 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "DISCIPLINE: Doing Difficult Things Can Set Us Free (FT, Jemima Kelly)",
+      "link": "https://www.ft.com/content/ef5e73f0-06ce-4eda-b3c8-7f2d0a279f43",
+      "pubDate": "Sun, 27 Dec 2026 20:11:51 GMT",
+      "description": "Comments"
+    },
+    {
       "title": "A walkable Bitcoin mining hall inside a Nostr village, on live block data",
       "link": "https://stacker.news/items/1637552",
       "pubDate": "Sun, 27 Dec 2026 19:39:34 GMT",
@@ -257,39 +281,15 @@
       "description": "Comments"
     },
     {
+      "title": "Gecko Slide: Open-Source Firmware for E-Paper Shelf Tags",
+      "link": "https://github.com/steanlab/gecko-slide",
+      "pubDate": "Sun, 27 Dec 2026 13:06:09 GMT",
+      "description": "Comments"
+    },
+    {
       "title": "If AI Is So Good, Why Is No One Using It? (The Guardian, Eduardo Porter)",
       "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
       "pubDate": "Sun, 27 Dec 2026 16:32:04 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "NFL Sunday- Discussion Thread",
-      "link": "https://stacker.news/items/1637520",
-      "pubDate": "Sun, 27 Dec 2026 18:09:01 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "New Predyx Market: First NFL Coach Fired",
-      "link": "https://stacker.news/items/1637502",
-      "pubDate": "Sun, 27 Dec 2026 17:15:46 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Teach the AI Models the Word of God (FT, Joe Miller)",
-      "link": "https://www.ft.com/content/d3135a3f-b574-4f3e-8936-469bf7c6c26a",
-      "pubDate": "Sun, 27 Dec 2026 16:19:46 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "I built a Shamir secret sharing tool 👀",
-      "link": "https://stacker.news/items/1637304",
-      "pubDate": "Sun, 27 Dec 2026 03:58:59 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Sunday Survey: Do you have money in Coinbase?",
-      "link": "https://stacker.news/items/1637474",
-      "pubDate": "Sun, 27 Dec 2026 16:01:00 GMT",
       "description": "Comments"
     }
   ]
