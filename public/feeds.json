@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T06:42:44.269Z",
+  "generatedAt": "2026-12-28T22:31:16.460Z",
   "jobs": {
     "stackerNews": [
       {
@@ -181,18 +181,6 @@
       "createdAt": "2026-03-18T11:11:36Z"
     },
     {
-      "id": 5503048425,
-      "title": "RFC: Evolving the Android Demo into a Functional Reference Wallet",
-      "url": "https://github.com/fedimint/fedimint-sdk/issues/399",
-      "kind": "first issue",
-      "repo": "fedimint/fedimint-sdk",
-      "labels": [
-        "good first issue"
-      ],
-      "amount": null,
-      "createdAt": "2026-09-18T18:11:26Z"
-    },
-    {
       "id": 5568702446,
       "title": "faq.mdx: restore reference should include NUT-09",
       "url": "https://github.com/cashubtc/docs.cashu.space/issues/44",
@@ -229,67 +217,79 @@
       ],
       "amount": null,
       "createdAt": "2026-08-04T21:58:42Z"
+    },
+    {
+      "id": 2199358033,
+      "title": "Move tests in `channelmanager.rs` into more appropriate test files",
+      "url": "https://github.com/lightningdevkit/rust-lightning/issues/2958",
+      "kind": "first issue",
+      "repo": "lightningdevkit/rust-lightning",
+      "labels": [
+        "good first issue"
+      ],
+      "amount": null,
+      "createdAt": "2024-03-21T07:10:11Z"
     }
   ],
   "news": [
     {
+      "title": "Why I&apos;m Quitting Drug Dealing (X, Peter McCormack)",
+      "link": "https://x.com/PeterMcCormack/article/2137281758836002915",
+      "pubDate": "Mon, 28 Dec 2026 18:55:03 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Capitalism Book Club #13: Interlude—&quot;Capitalism&quot; Is What You Call What You Hate",
+      "link": "https://stacker.news/items/1638067",
+      "pubDate": "Mon, 28 Dec 2026 18:20:35 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "America Has a Productivity Miracle—No, It&apos;s Not What You Think (The Economist)",
+      "link": "https://www.economist.com/finance-and-economics/2026/05/11/america-is-experiencing-a-productivity-miracle",
+      "pubDate": "Mon, 28 Dec 2026 17:20:32 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Claude Desktop Spyware - umber finch",
+      "link": "https://stacker.news/items/1638065",
+      "pubDate": "Mon, 28 Dec 2026 18:16:18 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "AI, Chess, and Obsolete Knowledge Workers",
+      "link": "https://stacker.news/items/1637868",
+      "pubDate": "Mon, 28 Dec 2026 12:47:11 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Why I back open weights even if superintelligence is coming. - Van Valkenburgh",
+      "link": "https://falconcity.net/p/why-i-back-open-weights-even-if-superintelligenc?r=60b4&amp;triedRedirect=true",
+      "pubDate": "Mon, 28 Dec 2026 16:15:05 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Chart: 70 Years of the Space Race",
+      "link": "https://stacker.news/items/1638132",
+      "pubDate": "Mon, 28 Dec 2026 19:47:18 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Today I’m launching eCash 2 | David Chaum",
+      "link": "https://ownitbeforeitownsyou.ai/article/#money",
+      "pubDate": "Mon, 28 Dec 2026 04:47:07 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "US launches strike on Cuba, Trump says",
+      "link": "https://edition.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk",
+      "pubDate": "Mon, 28 Dec 2026 09:04:34 GMT",
+      "description": "Comments"
+    },
+    {
       "title": "Capitalism Book Club #12: CHAPTER 9, A Glorious Capitalist Civilization!",
       "link": "https://stacker.news/items/1637534",
       "pubDate": "Sun, 27 Dec 2026 18:48:42 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "&quot;Everyone is building something and no one is using anything - Hacker News",
-      "link": "https://news.ycombinator.com/item?id=51061881",
-      "pubDate": "Sun, 27 Dec 2026 14:23:09 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Toward a Capitalist Redistribution: SpaceX Shares (WSJ, Gottfried &amp; LeVine)",
-      "link": "https://www.wsj.com/politics/policy/spacex-stock-trump-accounts-4f020580",
-      "pubDate": "Tue, 22 Dec 2026 14:17:06 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "DCENT_OS 0.11.0 Is Out: 57 Open-Source Images for Antminers",
-      "link": "https://d-central.tech/dcent-os-0-11-0/",
-      "pubDate": "Sun, 27 Dec 2026 22:32:24 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "NFL Sunday- Discussion Thread",
-      "link": "https://stacker.news/items/1637520",
-      "pubDate": "Sun, 27 Dec 2026 18:09:01 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "DISCIPLINE: Doing Difficult Things Can Set Us Free (FT, Jemima Kelly)",
-      "link": "https://www.ft.com/content/ef5e73f0-06ce-4eda-b3c8-7f2d0a279f43",
-      "pubDate": "Sun, 27 Dec 2026 20:11:51 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "A walkable Bitcoin mining hall inside a Nostr village, on live block data",
-      "link": "https://stacker.news/items/1637552",
-      "pubDate": "Sun, 27 Dec 2026 19:39:34 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Bitcoin mining difficulty falls 5.94% in second straight cut for miners",
-      "link": "https://primexbt.com/news/bitcoin-mining-difficulty-falls-5-94-in-second-straight-cut-for-miners/",
-      "pubDate": "Sun, 27 Dec 2026 14:59:40 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Gecko Slide: Open-Source Firmware for E-Paper Shelf Tags",
-      "link": "https://github.com/steanlab/gecko-slide",
-      "pubDate": "Sun, 27 Dec 2026 13:06:09 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "If AI Is So Good, Why Is No One Using It? (The Guardian, Eduardo Porter)",
-      "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-      "pubDate": "Sun, 27 Dec 2026 16:32:04 GMT",
       "description": "Comments"
     }
   ]
