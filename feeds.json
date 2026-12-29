@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:13:12.659Z",
+  "generatedAt": "2026-12-29T19:59:55.046Z",
   "jobs": {
     "stackerNews": [
       {
@@ -106,6 +106,18 @@
     }
   },
   "bounties": [
+    {
+      "id": 2199358033,
+      "title": "Move tests in `channelmanager.rs` into more appropriate test files",
+      "url": "https://github.com/lightningdevkit/rust-lightning/issues/2958",
+      "kind": "first issue",
+      "repo": "lightningdevkit/rust-lightning",
+      "labels": [
+        "good first issue"
+      ],
+      "amount": null,
+      "createdAt": "2024-03-21T07:10:11Z"
+    },
     {
       "id": 2007514239,
       "title": "Add pagination",
@@ -217,21 +229,27 @@
       ],
       "amount": null,
       "createdAt": "2026-08-04T21:58:42Z"
-    },
-    {
-      "id": 2199358033,
-      "title": "Move tests in `channelmanager.rs` into more appropriate test files",
-      "url": "https://github.com/lightningdevkit/rust-lightning/issues/2958",
-      "kind": "first issue",
-      "repo": "lightningdevkit/rust-lightning",
-      "labels": [
-        "good first issue"
-      ],
-      "amount": null,
-      "createdAt": "2024-03-21T07:10:11Z"
     }
   ],
   "news": [
+    {
+      "title": "Sam Gregg&apos;s &quot;The Civilization of Commerce&quot; (WSJ, Furchgott-Roth)",
+      "link": "https://www.wsj.com/arts-culture/books/the-civilization-of-commerce-review-defending-the-invisible-hand-1be166e9",
+      "pubDate": "Tue, 29 Dec 2026 16:00:59 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Revived ~security",
+      "link": "https://stacker.news/items/1638427",
+      "pubDate": "Tue, 29 Dec 2026 09:36:24 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "I need to buy a 2TB SSD, what&apos;s your favorite brand?",
+      "link": "https://stacker.news/items/1638725",
+      "pubDate": "Tue, 29 Dec 2026 19:39:50 GMT",
+      "description": "Comments"
+    },
     {
       "title": "Paying My Bills with Bitcoin, No Exchange Needed",
       "link": "https://stacker.news/items/1638374",
@@ -239,57 +257,39 @@
       "description": "Comments"
     },
     {
-      "title": "Why I&apos;m Quitting Drug Dealing (X, Peter McCormack)",
-      "link": "https://x.com/PeterMcCormack/article/2137281758836002915",
-      "pubDate": "Mon, 28 Dec 2026 18:55:03 GMT",
+      "title": "A reminder from Oct 2024",
+      "link": "https://stacker.news/items/733426",
+      "pubDate": "Tue, 29 Dec 2026 12:47:18 GMT",
       "description": "Comments"
     },
     {
-      "title": "Capitalism Book Club #13: Interlude—&quot;Capitalism&quot; Is What You Call What You Hate",
-      "link": "https://stacker.news/items/1638067",
-      "pubDate": "Mon, 28 Dec 2026 18:20:35 GMT",
+      "title": "BFire - peer-to-peer market for physical goods and Bitcoin",
+      "link": "https://bfire.org/listings",
+      "pubDate": "Tue, 29 Dec 2026 17:54:46 GMT",
       "description": "Comments"
     },
     {
-      "title": "KYC data breaches in the last 60 days",
-      "link": "https://batcoinz.com/kyc-data-breaches",
-      "pubDate": "Mon, 28 Dec 2026 23:26:30 GMT",
+      "title": "Satoshi Settlers · The living atlas (2001)",
+      "link": "https://satoshisettlers.com/",
+      "pubDate": "Tue, 29 Dec 2026 19:05:10 GMT",
       "description": "Comments"
     },
     {
-      "title": "America Has a Productivity Miracle—No, It&apos;s Not What You Think (The Economist)",
-      "link": "https://www.economist.com/finance-and-economics/2026/05/11/america-is-experiencing-a-productivity-miracle",
-      "pubDate": "Mon, 28 Dec 2026 17:20:32 GMT",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "pubDate": "Tue, 29 Dec 2026 15:11:41 GMT",
       "description": "Comments"
     },
     {
-      "title": "bloodmoney: Bitcoin node written in Blood - mutatrum",
-      "link": "https://github.com/mutatrum/bloodmoney",
-      "pubDate": "Tue, 29 Dec 2026 03:11:57 GMT",
+      "title": "Release Bitcoin Core 32.2",
+      "link": "https://github.com/bitcoin/bitcoin/releases/tag/v32.2",
+      "pubDate": "Tue, 29 Dec 2026 15:02:27 GMT",
       "description": "Comments"
     },
     {
-      "title": "Countries Attacked by the U.S. Since 1941",
-      "link": "https://stacker.news/items/1638328",
-      "pubDate": "Tue, 29 Dec 2026 01:50:48 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Gun Mute by C.E.J. Pacian",
-      "link": "https://pacian.itch.io/gun-mute",
-      "pubDate": "Tue, 29 Dec 2026 03:47:50 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "MNF- Giants vs Lions Discussion Thread",
-      "link": "https://stacker.news/items/1638302",
-      "pubDate": "Tue, 29 Dec 2026 01:16:41 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "China moves to ban building, selling and even storing bitcoin mining machines",
-      "link": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
-      "pubDate": "Fri, 25 Dec 2026 16:08:43 GMT",
+      "title": "New Singapore Library",
+      "link": "https://stacker.news/items/1638375",
+      "pubDate": "Tue, 29 Dec 2026 05:17:42 GMT",
       "description": "Comments"
     }
   ]
