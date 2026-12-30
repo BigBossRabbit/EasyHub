@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:59:55.046Z",
+  "generatedAt": "2026-12-30T06:35:07.852Z",
   "jobs": {
     "stackerNews": [
       {
@@ -233,21 +233,33 @@
   ],
   "news": [
     {
+      "title": "Top 10 Movies I Watched in 2026 🎬 - Car’s list",
+      "link": "https://stacker.news/items/1638872",
+      "pubDate": "Wed, 30 Dec 2026 00:32:07 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Will We All Go Together When We Go? (Quillette, Steven Pinker)",
+      "link": "https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/",
+      "pubDate": "Tue, 29 Dec 2026 21:41:49 GMT",
+      "description": "Comments"
+    },
+    {
       "title": "Sam Gregg&apos;s &quot;The Civilization of Commerce&quot; (WSJ, Furchgott-Roth)",
       "link": "https://www.wsj.com/arts-culture/books/the-civilization-of-commerce-review-defending-the-invisible-hand-1be166e9",
       "pubDate": "Tue, 29 Dec 2026 16:00:59 GMT",
       "description": "Comments"
     },
     {
-      "title": "Revived ~security",
-      "link": "https://stacker.news/items/1638427",
-      "pubDate": "Tue, 29 Dec 2026 09:36:24 GMT",
+      "title": "Tough century for Cards fans",
+      "link": "https://x.com/sandonfl/status/2137994361384374520",
+      "pubDate": "Wed, 30 Dec 2026 02:46:11 GMT",
       "description": "Comments"
     },
     {
-      "title": "I need to buy a 2TB SSD, what&apos;s your favorite brand?",
-      "link": "https://stacker.news/items/1638725",
-      "pubDate": "Tue, 29 Dec 2026 19:39:50 GMT",
+      "title": "South Korea: 398,000 foreigners&apos; personal information leaked",
+      "link": "https://www.reuters.com/world/asia-pacific/south-korea-says-398000-foreigners-personal-information-leaked-website-hacks-2026-12-29/",
+      "pubDate": "Tue, 29 Dec 2026 12:05:36 GMT",
       "description": "Comments"
     },
     {
@@ -257,15 +269,15 @@
       "description": "Comments"
     },
     {
-      "title": "A reminder from Oct 2024",
-      "link": "https://stacker.news/items/733426",
-      "pubDate": "Tue, 29 Dec 2026 12:47:18 GMT",
+      "title": "I need to buy a 2TB SSD, what&apos;s your favorite brand?",
+      "link": "https://stacker.news/items/1638725",
+      "pubDate": "Tue, 29 Dec 2026 19:39:50 GMT",
       "description": "Comments"
     },
     {
-      "title": "BFire - peer-to-peer market for physical goods and Bitcoin",
-      "link": "https://bfire.org/listings",
-      "pubDate": "Tue, 29 Dec 2026 17:54:46 GMT",
+      "title": "Kazakhstan channels locally mined Bitcoin into state crypto reserve",
+      "link": "https://qazinform.com/news/kazakhstan-channels-locally-mined-bitcoin-into-state-crypto-reserve-3d55bf",
+      "pubDate": "Tue, 29 Dec 2026 14:39:41 GMT",
       "description": "Comments"
     },
     {
@@ -275,21 +287,9 @@
       "description": "Comments"
     },
     {
-      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-      "pubDate": "Tue, 29 Dec 2026 15:11:41 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Release Bitcoin Core 32.2",
-      "link": "https://github.com/bitcoin/bitcoin/releases/tag/v32.2",
-      "pubDate": "Tue, 29 Dec 2026 15:02:27 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "New Singapore Library",
-      "link": "https://stacker.news/items/1638375",
-      "pubDate": "Tue, 29 Dec 2026 05:17:42 GMT",
+      "title": "YubiKey 5C &amp; 5 NFC Review: Hardware Security Keys Tested",
+      "link": "https://blockdyor.com/yubikey-5c-5-nfc-review",
+      "pubDate": "Tue, 29 Dec 2026 12:41:20 GMT",
       "description": "Comments"
     }
   ]
