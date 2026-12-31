@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:28:00.578Z",
+  "generatedAt": "2026-12-31T19:53:27.567Z",
   "jobs": {
     "stackerNews": [
       {
@@ -233,39 +233,33 @@
   ],
   "news": [
     {
+      "title": "Latest Strikes #52 - December 21st-27th 2026",
+      "link": "https://stacker.news/items/1639797",
+      "pubDate": "Thu, 31 Dec 2026 17:24:08 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Capitalism Book Club #15: CHAPTER 11, Reconstructing Capital, 1870-1914",
+      "link": "https://stacker.news/items/1639757",
+      "pubDate": "Thu, 31 Dec 2026 16:35:12 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Nobody Asked for This AI Future (Silver Bulletin, Nate Silver)",
+      "link": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "pubDate": "Thu, 31 Dec 2026 11:35:46 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Beckert Musings: This Anticapitalist History Book Is Wrong (Reason, PhilMagness)",
+      "link": "https://reason.com/2025/12/29/this-1300-page-anticapitalist-history-gets-a-few-things-wrong/",
+      "pubDate": "Thu, 31 Dec 2026 13:31:21 GMT",
+      "description": "Comments"
+    },
+    {
       "title": "NIST: all ECC (including large curve) disallowed starting 2029",
       "link": "https://csrc.nist.gov/projects/crypto-transitions",
       "pubDate": "Thu, 31 Dec 2026 00:47:26 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "How to Make Everyone a Capitalist: Just Give Them Your Stocks,Ray Dalio(Fortune)",
-      "link": "https://fortune.com/article/ray-dalio-60-million-trump-accounts-connecticut-kids/",
-      "pubDate": "Wed, 30 Dec 2026 23:07:41 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Waystone Updates -",
-      "link": "https://delvingbitcoin.org/t/waystone-updates/4108",
-      "pubDate": "Wed, 30 Dec 2026 21:39:59 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Bitcoin mining fees swallow $96,500 in 30 seconds",
-      "link": "https://crypto.news/bitcoin-mining-fees-96500-sweeper-bots/",
-      "pubDate": "Wed, 30 Dec 2026 07:08:33 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "The U.S. Debt Crisis is Already Here (Atlantic, Robin Wigglesworth)",
-      "link": "https://www.theatlantic.com/ideas/2026/12/us-debt-crisis-arrival/689899/",
-      "pubDate": "Wed, 30 Dec 2026 21:30:40 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "USG Follow-Up Joint Statement on Post-Quantum Cryptography",
-      "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-      "pubDate": "Thu, 31 Dec 2026 01:49:24 GMT",
       "description": "Comments"
     },
     {
@@ -275,21 +269,27 @@
       "description": "Comments"
     },
     {
-      "title": "Capitalism Book Club #13: CHAPTER 10, Rebellions",
-      "link": "https://stacker.news/items/1639218",
-      "pubDate": "Wed, 30 Dec 2026 17:01:03 GMT",
+      "title": "1,049 Good News Stories from 2026 (Human Progress, Malcolm Cochran)",
+      "link": "https://humanprogress.org/1049-good-news-stories-from-2026/",
+      "pubDate": "Thu, 31 Dec 2026 12:02:47 GMT",
       "description": "Comments"
     },
     {
-      "title": "SN BETS: Sabres vs Panthers. Banged up but need a Win! Game #40 of 84!",
-      "link": "https://stacker.news/items/1639327",
-      "pubDate": "Wed, 30 Dec 2026 20:18:36 GMT",
+      "title": "The best AI and business satire I&apos;ve read in a bit",
+      "link": "https://tbsky.app/profile/gothburz.bsky.social/post/3n5y3eud7w62g",
+      "pubDate": "Thu, 31 Dec 2026 18:47:36 GMT",
       "description": "Comments"
     },
     {
-      "title": "Hashrate Index Roundup: December 28, 2026",
-      "link": "https://hashrateindex.com/blog/hashrate-index-roundup-december-28-2026/",
-      "pubDate": "Tue, 29 Dec 2026 15:35:33 GMT",
+      "title": "Chad: A laser-cut stainless steel SeedQR backup, punched by hand",
+      "link": "https://github.com/sesi-the-man/chad",
+      "pubDate": "Thu, 31 Dec 2026 15:16:00 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Happy new year! Here&apos;s a metal cover of &quot;Backstreet&apos;s Back.&quot;",
+      "link": "https://www.youtube.com/watch?v=shTUKuhuO-8",
+      "pubDate": "Thu, 31 Dec 2026 15:17:46 GMT",
       "description": "Comments"
     }
   ]
