@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:36:08.125Z",
+  "generatedAt": "2026-12-31T06:28:00.578Z",
   "jobs": {
     "stackerNews": [
       {
@@ -233,63 +233,63 @@
   ],
   "news": [
     {
+      "title": "NIST: all ECC (including large curve) disallowed starting 2029",
+      "link": "https://csrc.nist.gov/projects/crypto-transitions",
+      "pubDate": "Thu, 31 Dec 2026 00:47:26 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "How to Make Everyone a Capitalist: Just Give Them Your Stocks,Ray Dalio(Fortune)",
+      "link": "https://fortune.com/article/ray-dalio-60-million-trump-accounts-connecticut-kids/",
+      "pubDate": "Wed, 30 Dec 2026 23:07:41 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Waystone Updates -",
+      "link": "https://delvingbitcoin.org/t/waystone-updates/4108",
+      "pubDate": "Wed, 30 Dec 2026 21:39:59 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Bitcoin mining fees swallow $96,500 in 30 seconds",
+      "link": "https://crypto.news/bitcoin-mining-fees-96500-sweeper-bots/",
+      "pubDate": "Wed, 30 Dec 2026 07:08:33 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "The U.S. Debt Crisis is Already Here (Atlantic, Robin Wigglesworth)",
+      "link": "https://www.theatlantic.com/ideas/2026/12/us-debt-crisis-arrival/689899/",
+      "pubDate": "Wed, 30 Dec 2026 21:30:40 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "USG Follow-Up Joint Statement on Post-Quantum Cryptography",
+      "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "pubDate": "Thu, 31 Dec 2026 01:49:24 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Would you trust an entirely AI-written soft fork?",
+      "link": "https://stacker.news/items/1639495",
+      "pubDate": "Thu, 31 Dec 2026 03:44:23 GMT",
+      "description": "Comments"
+    },
+    {
       "title": "Capitalism Book Club #13: CHAPTER 10, Rebellions",
       "link": "https://stacker.news/items/1639218",
       "pubDate": "Wed, 30 Dec 2026 17:01:03 GMT",
       "description": "Comments"
     },
     {
-      "title": "Top 10 Movies I Watched in 2026 🎬 - Car’s list",
-      "link": "https://stacker.news/items/1638872",
-      "pubDate": "Wed, 30 Dec 2026 00:32:07 GMT",
+      "title": "SN BETS: Sabres vs Panthers. Banged up but need a Win! Game #40 of 84!",
+      "link": "https://stacker.news/items/1639327",
+      "pubDate": "Wed, 30 Dec 2026 20:18:36 GMT",
       "description": "Comments"
     },
     {
-      "title": "AI-Quantum Fears Killed Bitcoin This Year (FT, Nikou Asgari)",
-      "link": "https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7",
-      "pubDate": "Wed, 30 Dec 2026 10:10:42 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "&quot;We now comfortably beat Pollard’s rho for P-521&quot; - asanso",
-      "link": "https://x.com/asanso/status/2138232605560439034",
-      "pubDate": "Wed, 30 Dec 2026 15:17:54 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Bank of India hit by cyberattack, hackers steal 67 accounts of ₹5.22 crore",
-      "link": "https://x.com/coinbureau/status/2138248038376161782",
-      "pubDate": "Wed, 30 Dec 2026 17:24:40 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Yes, the Industrial Revolution Raised Living Standards (SlowBoring, Yglesias)",
-      "link": "https://www.slowboring.com/p/yes-the-industrial-revolution-raised",
-      "pubDate": "Wed, 30 Dec 2026 10:25:33 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Pick your Week 16 Hot Take",
-      "link": "https://stacker.news/items/1639230",
-      "pubDate": "Wed, 30 Dec 2026 17:22:45 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Ben Arc on the LNbits hack, AI hackers vs legacy systems, and fungibility",
-      "link": "https://bitcoin-takeover.com/s17-e61-ben-arc-lnbits-bitcoin-ai-hacks/",
-      "pubDate": "Wed, 30 Dec 2026 12:59:46 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Most of your Claude bill is probably the model rereading the conversation",
-      "link": "https://ajaychavda.com/blog/most-of-your-claude-bill-is-probably-the-model-rereading-the-conversation",
-      "pubDate": "Wed, 30 Dec 2026 07:43:25 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Chinese Intelligence Used Lawyer to Target U.S. Diplomats With Sex",
-      "link": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html?unlocked_article_code=1.b1E.RCIg.xI5-QzwAgOZl&amp;smid=nytcore-ios-share",
-      "pubDate": "Wed, 30 Dec 2026 16:01:13 GMT",
+      "title": "Hashrate Index Roundup: December 28, 2026",
+      "link": "https://hashrateindex.com/blog/hashrate-index-roundup-december-28-2026/",
+      "pubDate": "Tue, 29 Dec 2026 15:35:33 GMT",
       "description": "Comments"
     }
   ]
