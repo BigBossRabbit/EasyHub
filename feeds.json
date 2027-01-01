@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T19:53:27.567Z",
+  "generatedAt": "2027-01-01T06:59:08.964Z",
   "jobs": {
     "stackerNews": [
       {
@@ -233,9 +233,33 @@
   ],
   "news": [
     {
+      "title": "field notes",
+      "link": "https://stacker.news/items/1639937",
+      "pubDate": "Thu, 31 Dec 2026 22:28:56 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Wriston, Havelock, and the Return of Orality - Neal Stephenson",
+      "link": "https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of",
+      "pubDate": "Thu, 31 Dec 2026 23:42:00 GMT",
+      "description": "Comments"
+    },
+    {
       "title": "Latest Strikes #52 - December 21st-27th 2026",
       "link": "https://stacker.news/items/1639797",
       "pubDate": "Thu, 31 Dec 2026 17:24:08 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "My Life with a $400 Chess Board",
+      "link": "https://stacker.news/items/1639763",
+      "pubDate": "Thu, 31 Dec 2026 16:41:16 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Waystone Updates -",
+      "link": "https://delvingbitcoin.org/t/waystone-updates/4108",
+      "pubDate": "Wed, 30 Dec 2026 21:39:59 GMT",
       "description": "Comments"
     },
     {
@@ -245,21 +269,15 @@
       "description": "Comments"
     },
     {
-      "title": "Nobody Asked for This AI Future (Silver Bulletin, Nate Silver)",
-      "link": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-      "pubDate": "Thu, 31 Dec 2026 11:35:46 GMT",
+      "title": "TNF- Ravens vs Bengals Discussion Thread",
+      "link": "https://stacker.news/items/1640004",
+      "pubDate": "Fri, 01 Jan 2027 01:08:10 GMT",
       "description": "Comments"
     },
     {
-      "title": "Beckert Musings: This Anticapitalist History Book Is Wrong (Reason, PhilMagness)",
-      "link": "https://reason.com/2025/12/29/this-1300-page-anticapitalist-history-gets-a-few-things-wrong/",
-      "pubDate": "Thu, 31 Dec 2026 13:31:21 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "NIST: all ECC (including large curve) disallowed starting 2029",
-      "link": "https://csrc.nist.gov/projects/crypto-transitions",
-      "pubDate": "Thu, 31 Dec 2026 00:47:26 GMT",
+      "title": "Satoshi Settlers · The living atlas (2001)",
+      "link": "https://satoshisettlers.com/",
+      "pubDate": "Tue, 29 Dec 2026 19:05:10 GMT",
       "description": "Comments"
     },
     {
@@ -269,27 +287,9 @@
       "description": "Comments"
     },
     {
-      "title": "1,049 Good News Stories from 2026 (Human Progress, Malcolm Cochran)",
-      "link": "https://humanprogress.org/1049-good-news-stories-from-2026/",
-      "pubDate": "Thu, 31 Dec 2026 12:02:47 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "The best AI and business satire I&apos;ve read in a bit",
-      "link": "https://tbsky.app/profile/gothburz.bsky.social/post/3n5y3eud7w62g",
-      "pubDate": "Thu, 31 Dec 2026 18:47:36 GMT",
-      "description": "Comments"
-    },
-    {
       "title": "Chad: A laser-cut stainless steel SeedQR backup, punched by hand",
       "link": "https://github.com/sesi-the-man/chad",
       "pubDate": "Thu, 31 Dec 2026 15:16:00 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Happy new year! Here&apos;s a metal cover of &quot;Backstreet&apos;s Back.&quot;",
-      "link": "https://www.youtube.com/watch?v=shTUKuhuO-8",
-      "pubDate": "Thu, 31 Dec 2026 15:17:46 GMT",
       "description": "Comments"
     }
   ]
