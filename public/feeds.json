@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T19:54:33.802Z",
+  "generatedAt": "2027-01-02T06:26:34.947Z",
   "jobs": {
     "stackerNews": [
       {
@@ -233,9 +233,21 @@
   ],
   "news": [
     {
+      "title": "PSA: Alby Hub nodes are being hacked and stolen from",
+      "link": "https://stacker.news/items/1640493",
+      "pubDate": "Fri, 01 Jan 2027 22:54:13 GMT",
+      "description": "Comments"
+    },
+    {
       "title": "field notes",
       "link": "https://stacker.news/items/1639937",
       "pubDate": "Thu, 31 Dec 2026 22:28:56 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "Den Year in Review: Moar Writing, Moah Reading, Moah Sats",
+      "link": "https://stacker.news/items/1640478",
+      "pubDate": "Fri, 01 Jan 2027 22:38:57 GMT",
       "description": "Comments"
     },
     {
@@ -251,9 +263,15 @@
       "description": "Comments"
     },
     {
-      "title": "THE BLACK HOLE",
-      "link": "https://x.com/Kruwed/status/2079911567013900334",
-      "pubDate": "Wed, 22 Jul 2026 13:07:20 GMT",
+      "title": "Two projects I&apos;m having a bash at, as a non dev",
+      "link": "https://stacker.news/items/1640465",
+      "pubDate": "Fri, 01 Jan 2027 22:07:46 GMT",
+      "description": "Comments"
+    },
+    {
+      "title": "How to Make Everyone a Capitalist: Just Give Them Your Stocks,Ray Dalio(Fortune)",
+      "link": "https://fortune.com/article/ray-dalio-60-million-trump-accounts-connecticut-kids/",
+      "pubDate": "Wed, 30 Dec 2026 23:07:41 GMT",
       "description": "Comments"
     },
     {
@@ -263,33 +281,15 @@
       "description": "Comments"
     },
     {
-      "title": "Anduril Lands $2.9 billion Navy Submarine Shipyard Contract",
-      "link": "https://www.cnbc.com/2026/10/06/anduril-navy-submarine-shipyard-contract.html",
-      "pubDate": "Tue, 06 Oct 2026 13:10:27 GMT",
+      "title": "I am running for President of the United States.",
+      "link": "https://stacker.news/items/1640710",
+      "pubDate": "Sat, 02 Jan 2027 02:46:25 GMT",
       "description": "Comments"
     },
     {
-      "title": "2026 Was Better Than It Sounded (WSJ Editorial)",
-      "link": "https://www.wsj.com/opinion/2026-was-better-than-it-sounded-9b6e2d24",
-      "pubDate": "Fri, 01 Jan 2027 19:10:38 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Pleb Economist #14: The Secretary Problem",
-      "link": "https://stacker.news/items/1599572",
-      "pubDate": "Wed, 21 Oct 2026 16:11:21 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Finding consensus on a cryptography upgrade - Bitcoin Optech Newsletter #437",
-      "link": "https://bitcoinops.org/en/newsletters/2027/01/01/",
-      "pubDate": "Fri, 01 Jan 2027 12:33:03 GMT",
-      "description": "Comments"
-    },
-    {
-      "title": "Bitcoin Stablecoins and the Freedom to Choose",
-      "link": "https://stacker.news/items/1588755",
-      "pubDate": "Mon, 05 Oct 2026 12:08:52 GMT",
+      "title": "The most lucky/rare difficult block in all of bitcoin history so far.",
+      "link": "https://stacker.news/items/1640366",
+      "pubDate": "Fri, 01 Jan 2027 18:30:07 GMT",
       "description": "Comments"
     }
   ]
